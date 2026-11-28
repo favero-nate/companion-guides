@@ -8,6 +8,7 @@ Among other topics, this lesson covers regression with a categorical (a.k.a., qu
 {{< video https://youtu.be/TdrgXQ0_rcY >}}
 
 {{< video https://youtu.be/r68PtY3v5ZY >}}
+
 ## Model script
 
 ``` r
