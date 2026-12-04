@@ -30,8 +30,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./beyond-this-guide.html" rel="next">
-<link href="./04-regression.html" rel="prev">
+<link href="./04-qual-qual-comparisons.html" rel="next">
+<link href="./04-stata-qual-quant-comparisons-section-2.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
@@ -249,7 +249,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./04-qual-quant-comparisons.html">Part 4: Qualitative Variables</a></li><li class="breadcrumb-item"><a href="./04-lab.html">Put it into Practice</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./04-stata-qual-quant-comparisons-section-1.html">Part 4: Comparing Means/Medians, Data Management</a></li><li class="breadcrumb-item"><a href="./04-lab.html">Put it into Practice</a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -391,7 +391,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
- <span class="menu-text">Part 4: Qualitative Variables</span></a>
+ <span class="menu-text">Part 4: Comparing Means/Medians, Data Management</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -399,10 +399,33 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./04-qual-quant-comparisons.html" class="sidebar-item-text sidebar-link">
+  <a href="./04-stata-qual-quant-comparisons-section-1.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Qualitative-Quantitative Relationships</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04-stata-qual-quant-comparisons-section-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Recoding Qualitative Variables</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04-lab.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Put it into Practice</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part 5: Qualitative Variables</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./04-qual-qual-comparisons.html" class="sidebar-item-text sidebar-link">
@@ -417,7 +440,7 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./04-lab.html" class="sidebar-item-text sidebar-link active">
+  <a href="./05-lab.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Put it into Practice</span></a>
   </div>
 </li>
@@ -447,7 +470,7 @@ ul.task-list li input[type="checkbox"] {
 <main class="content" id="quarto-document-content">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./04-qual-quant-comparisons.html">Part 4: Qualitative Variables</a></li><li class="breadcrumb-item"><a href="./04-lab.html">Put it into Practice</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./04-stata-qual-quant-comparisons-section-1.html">Part 4: Comparing Means/Medians, Data Management</a></li><li class="breadcrumb-item"><a href="./04-lab.html">Put it into Practice</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">Put it into Practice</h1>
 </div>
@@ -469,16 +492,14 @@ ul.task-list li input[type="checkbox"] {
 <p>Now it’s time to try things out for yourself. Complete each of the following steps, based on what we learned in this chapter.</p>
 <p>Unless your instructor tells you otherwise, use an <span>do-file</span> to execute all code needed to accomplish the following:</p>
 <ol type="1">
-<li><p>Load in the Vulnerable Neighborhoods Survey dataset (<code>vns.dta</code>).<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> You can download it <a href="https://learndata.net/vns.dta">here</a> and save it on your computer. <span>Or you can load the file directly into Stata through the Internet with the following URL: <a href="https://learndata.net/vns.dta" class="uri">https://learndata.net/vns.dta</a></span> </p></li>
+<li>Load in the Vulnerable Neighborhoods Survey dataset (<code>vns.dta</code>).<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> You can download it <a href="https://learndata.net/vns.dta">here</a> and save it on your computer. <span>Or you can load the file directly into Stata through the Internet with the following URL: <a href="https://learndata.net/vns.dta" class="uri">https://learndata.net/vns.dta</a></span> </li>
+</ol>
+<ol start="2" type="1">
 <li><p>Find the means and medians of <code>avg_disgust</code> by <code>gender</code> (i.e., for females and for males).</p></li>
 <li><p>Create a boxplot to compare <code>avg_disgust</code> across genders.</p></li>
-<li><p>Create a two-way frequency table with percentages by column (or row) for the variables <code>perceived_discrim</code> and <code>gender</code>. Then, create one for <code>perceived_discrim</code> and <code>immstatus</code>.</p></li>
-<li><p>Create bar charts that visualize the comparisons shown in both tables from the prior item.</p></li>
 <li><p>Create a binary variable indicating perceived discrimination. “Yes” should be coded as 1, “No” should be coded as 0, and “Don’t know” should be coded as missing. Create a two-way frequency table that shows how this new variable maps to the original variable, including missing values.</p></li>
-<li><p>Run a regression with <code>avg_disgust</code> as the dependent variable and <code>gender</code> and <code>immstatus</code> as independent variables. Make sure both independent variables are treated as factor (qualitative) variables.</p></li>
-<li><p>Run a regression with the binary discrimination measure (created in step 6) as the dependent variable and <code>gender</code> and <code>immstatus</code> as independent variables. Make sure both independent variables are treated as factor (qualitative) variables.</p></li>
 </ol>
-<p>After completing all of this, you should save your <span>do-file</span> in a folder that is convenient to access. If you are submitting work to an instructor, they will likely want you to send them both your <span>do-file</span> and a Word doc containing your results for items 2-8.</p>
+<p>After completing all of this, you should save your <span>do-file</span> in a folder that is convenient to access. If you are submitting work to an instructor, they will likely want you to send them both your <span>do-file</span> and a Word doc containing your results.</p>
 
 
 <section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
@@ -904,13 +925,13 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="./04-regression.html" class="pagination-link" aria-label="Regression with Qualitative Variables">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Regression with Qualitative Variables</span>
+      <a href="./04-stata-qual-quant-comparisons-section-2.html" class="pagination-link" aria-label="Recoding Qualitative Variables">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Recoding Qualitative Variables</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./beyond-this-guide.html" class="pagination-link" aria-label="Beyond this Guide">
-        <span class="nav-page-text">Beyond this Guide</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./04-qual-qual-comparisons.html" class="pagination-link" aria-label="Qualitative-Qualitative Relationships">
+        <span class="nav-page-text">Qualitative-Qualitative Relationships</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

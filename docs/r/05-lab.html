@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Qualitative-Quantitative Relationships – Stata Companion Guide</title>
+<title>Put it into Practice – R Companion Guide</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -30,8 +30,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./04-qual-qual-comparisons.html" rel="next">
-<link href="./03-lab.html" rel="prev">
+<link href="./instructor-notes.html" rel="next">
+<link href="./05-regression.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
@@ -249,7 +249,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./04-qual-quant-comparisons.html">Part 4: Qualitative Variables</a></li><li class="breadcrumb-item"><a href="./04-qual-quant-comparisons.html">Qualitative-Quantitative Relationships</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./05-data-management.html">Part 5: Data Management, Qualitative Dependent Variables</a></li><li class="breadcrumb-item"><a href="./05-lab.html">Put it into Practice</a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -264,7 +264,7 @@ ul.task-list li input[type="checkbox"] {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
-      <a href="./">Stata Companion Guide</a> 
+      <a href="./">R Companion Guide</a> 
         <div class="sidebar-tools-main">
   <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
@@ -399,14 +399,14 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./04-qual-quant-comparisons.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Qualitative-Quantitative Relationships</span></a>
+  <a href="./04-qual-qual-comparisons.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Qualitative-Qualitative Relationships</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./04-qual-qual-comparisons.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Qualitative-Qualitative Relationships</span></a>
+  <a href="./04-qual-quant-comparisons.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Qualitative-Quantitative Relationships</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -423,12 +423,41 @@ ul.task-list li input[type="checkbox"] {
 </li>
       </ul>
   </li>
-        <li class="sidebar-item">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part 5: Data Management, Qualitative Dependent Variables</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./beyond-this-guide.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Beyond this Guide</span></a>
+  <a href="./05-data-management.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Data Management</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-recoding.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Recoding Variables</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-regression.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Regression and Qualitative Dependent Variables</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-lab.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Put it into Practice</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./instructor-notes.html" class="sidebar-item-text sidebar-link">
@@ -440,22 +469,16 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">Table of contents</h2>
-   
-  <ul>
-  <li><a href="#key-conceptscommands" id="toc-key-conceptscommands" class="nav-link active" data-scroll-target="#key-conceptscommands">Key concepts/commands:</a></li>
-  </ul>
-</nav>
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./04-qual-quant-comparisons.html">Part 4: Qualitative Variables</a></li><li class="breadcrumb-item"><a href="./04-qual-quant-comparisons.html">Qualitative-Quantitative Relationships</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./05-data-management.html">Part 5: Data Management, Qualitative Dependent Variables</a></li><li class="breadcrumb-item"><a href="./05-lab.html">Put it into Practice</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">Qualitative-Quantitative Relationships</h1>
+<h1 class="title">Put it into Practice</h1>
 </div>
 
 
@@ -472,38 +495,23 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Note: Part 4 of this Guide is longer than prior parts, so you may want to split it into two sessions: this page can serve as session A, and the remaining pages can serve as session B.</p>
-<p>There are two videos that go with this page:</p>
-<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/WdQ47WnZNDg" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
-<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/p-qsXQLaY4A" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
-<section id="key-conceptscommands" class="level2">
-<h2 class="anchored" data-anchor-id="key-conceptscommands">Key concepts/commands:</h2>
+<p>Now it’s time to try things out for yourself. Complete each of the following steps, based on what we learned in this chapter.</p>
+<p>Unless your instructor tells you otherwise, use an <span>R script</span> to execute all code needed to accomplish the following:</p>
 <ol type="1">
-<li><p><code>clear all</code>: empty out not just the current dataset but also other things stored in Stata’s memory</p>
-<pre><code>clear all</code></pre></li>
-<li><p><code>bys</code>: repeat a command for different subsets of the data</p>
-<pre><code>bys schooltype: sum combined_score, detail</code></pre></li>
-<li><p><code>over()</code> option: for many graphs, allows for grouping by a qualitative variable</p>
-<pre><code>graph box combined_score, over(schooltype)</code></pre></li>
-<li><p><code>encode</code>: create a numeric version of a string variable</p>
-<pre><code>encode overallgrade, gen(grade_factor)</code></pre></li>
-<li><p><code>replace</code>: change (some) values for a variable</p>
-<pre><code>replace grade_A = 1 if overallgrade == "A"</code></pre></li>
-<li><p><code>if</code>: impose a restriction on a command (e.g., only apply to certain observations)</p>
-<pre><code>replace grade_A = 1 if overallgrade == "A"</code></pre></li>
-<li><p><code>==</code>: check whether two things are equal</p>
-<pre><code>replace grade_A = 1 if overallgrade == "A"</code></pre></li>
-<li><p><code>!=</code>: means “not equal” (the exclamation point means “not”)</p>
-<pre><code>replace grade_A = 0 if overallgrade != "A" &amp; overallgrade != ""</code></pre></li>
-<li><p><code>missing</code> option with <code>tab</code>: include missing values in frequency table</p>
-<pre><code>tab overallgrade grade_A, missing</code></pre></li>
-<li><p><code>gen()</code> option with <code>tab</code>: create binary variables indicating each value from a frequency table</p>
-<pre><code>tab overallgrade, gen(grade_)</code></pre></li>
-<li><p><code>save</code>: save the current dataset</p>
-<pre><code>save "nycschools_modified.dta", replace</code></pre></li>
+<li>This exercise build directly on the one from Part 4. Once again, load in the Vulnerable Neighborhoods Survey dataset (<code>vns.dta</code>).<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> You can download it <a href="https://learndata.net/vns.dta">here</a> and save it on your computer. <span>Or you can load the file directly into R through the Internet with the following URL: <a href="https://learndata.net/vns.dta" class="uri">https://learndata.net/vns.dta</a></span></li>
 </ol>
+<ol start="2" type="1">
+<li><p>Create a binary variable indicating perceived discrimination. “Yes” should be coded as 1, “No” should be coded as 0, and “Don’t know” should be coded as missing. Create a two-way frequency table that shows how this new variable maps to the original variable, including missing values.</p></li>
+<li><p>Run a regression with the binary discrimination measure (created in step 2) as the dependent variable and <code>gender</code> and <code>immstatus</code> as independent variables. Make sure both independent variables are treated as factor (qualitative) variables.</p></li>
+</ol>
+<p>After completing all of this, you should save your <span>R script</span> in a folder that is convenient to access. If you are submitting work to an instructor, they will likely want you to send them both your <span>R script</span> and a Word doc containing your results.</p>
 
 
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>This is a modified version of data obtained from Sønderskov and colleagues: <a href="https://doi.org/10.17605/OSF.IO/62BV5" class="uri">https://doi.org/10.17605/OSF.IO/62BV5</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</a>)<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
 </section>
 
 </main> <!-- /main -->
@@ -922,13 +930,13 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="./03-lab.html" class="pagination-link" aria-label="Put it into Practice">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Put it into Practice</span>
+      <a href="./05-regression.html" class="pagination-link" aria-label="Regression and Qualitative Dependent Variables">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Regression and Qualitative Dependent Variables</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./04-qual-qual-comparisons.html" class="pagination-link" aria-label="Qualitative-Qualitative Relationships">
-        <span class="nav-page-text">Qualitative-Qualitative Relationships</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./instructor-notes.html" class="pagination-link" aria-label="Instructor Notes">
+        <span class="nav-page-text">Instructor Notes</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

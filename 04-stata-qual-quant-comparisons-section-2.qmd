@@ -1,0 +1,20 @@
+# Recoding Qualitative Variables {.unnumbered}
+
+::: {.content-visible when-profile="stata"}
+{{< video https://youtu.be/p-qsXQLaY4A >}}
+
+## Key concepts/commands:
+
+1.  `gen()` option with `tab`: create binary variables indicating each value from a frequency table
+
+    ```         
+    tab overallgrade, gen(grade_)
+    ```
+
+2.  `save`: save the current dataset
+
+    ```         
+    save "nycschools_modified.dta", replace
+    ```
+:::
+

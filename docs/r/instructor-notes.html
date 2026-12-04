@@ -30,7 +30,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./05-data-management.html" rel="prev">
+<link href="./05-lab.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
@@ -425,7 +425,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
- <span class="menu-text">Part 5: Data Management</span></a>
+ <span class="menu-text">Part 5: Data Management, Qualitative Dependent Variables</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -434,7 +434,25 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./05-data-management.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Data Management, Qualitative Dependent Variables</span></a>
+ <span class="menu-text">Data Management</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-recoding.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Recoding Variables</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-regression.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Regression and Qualitative Dependent Variables</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-lab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Put it into Practice</span></a>
   </div>
 </li>
       </ul>
@@ -463,9 +481,9 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#week-4-working-with-qualitative-variables-r-companion-guide-part-4" id="toc-week-4-working-with-qualitative-variables-r-companion-guide-part-4" class="nav-link" data-scroll-target="#week-4-working-with-qualitative-variables-r-companion-guide-part-4">Week 4: Working with Qualitative Variables (<em>R Companion Guide</em> Part 4)</a></li>
   <li><a href="#week-5-data-management-and-qualitative-dependent-variables-r-companion-guide-part-5" id="toc-week-5-data-management-and-qualitative-dependent-variables-r-companion-guide-part-5" class="nav-link" data-scroll-target="#week-5-data-management-and-qualitative-dependent-variables-r-companion-guide-part-5">Week 5: Data Management and Qualitative Dependent Variables (<em>R Companion Guide</em> Part 5)</a></li>
   <li><a href="#week-6-more-data-visualization-grammar-of-graphics" id="toc-week-6-more-data-visualization-grammar-of-graphics" class="nav-link" data-scroll-target="#week-6-more-data-visualization-grammar-of-graphics">Week 6: More Data Visualization (Grammar of Graphics)</a></li>
-  <li><a href="#week-7-regression-output-and-robust-standard-errors" id="toc-week-7-regression-output-and-robust-standard-errors" class="nav-link" data-scroll-target="#week-7-regression-output-and-robust-standard-errors">Week 7: Regression output and robust standard errors</a></li>
-  <li><a href="#week-8-making-nice-tables" id="toc-week-8-making-nice-tables" class="nav-link" data-scroll-target="#week-8-making-nice-tables">Week 8: Making Nice Tables</a></li>
-  <li><a href="#week-9-r4ds-as-a-reference-tool" id="toc-week-9-r4ds-as-a-reference-tool" class="nav-link" data-scroll-target="#week-9-r4ds-as-a-reference-tool">Week 9: <em>R4DS</em> as a Reference Tool</a></li>
+  <li><a href="#week-7-making-nice-tables" id="toc-week-7-making-nice-tables" class="nav-link" data-scroll-target="#week-7-making-nice-tables">Week 7: Making Nice Tables</a></li>
+  <li><a href="#week-8-r4ds-as-a-reference-tool" id="toc-week-8-r4ds-as-a-reference-tool" class="nav-link" data-scroll-target="#week-8-r4ds-as-a-reference-tool">Week 8: <em>R4DS</em> as a Reference Tool</a></li>
+  <li><a href="#week-9-regression-output-and-robust-standard-errors" id="toc-week-9-regression-output-and-robust-standard-errors" class="nav-link" data-scroll-target="#week-9-regression-output-and-robust-standard-errors">Week 9: Regression output and robust standard errors</a></li>
   <li><a href="#week-10-plotting-predicted-values-from-regression-1" id="toc-week-10-plotting-predicted-values-from-regression-1" class="nav-link" data-scroll-target="#week-10-plotting-predicted-values-from-regression-1">Week 10: Plotting Predicted Values from Regression</a></li>
   </ul></li>
   </ul>
@@ -499,7 +517,7 @@ ul.task-list li input[type="checkbox"] {
 <p>I’ve constructed this outline to span 10 weeks, since a typical 15 week course on introductory statistics may reserve some weeks for exams or other content.</p>
 <section id="week-1-getting-started-statar-companion-guide-part-1" class="level3">
 <h3 class="anchored" data-anchor-id="week-1-getting-started-statar-companion-guide-part-1">Week 1: Getting Started (<span><em>R</em></span> <em>Companion Guide</em> Part 1)</h3>
-<p>Depending on what kind of setup you have for running your software (e.g., in a virtual desktop environment), students may struggle to figure out how to transfer graphs into Word or whatever format you use for student submissions. You may want to walk students through how to do this. You might also want to show students what it means to have a clean script file that will execute in full.</p>
+<p>Depending on what kind of setup you have for running your software (e.g., in a virtual desktop environment), students may struggle to figure out how to transfer graphs into Word or whatever format you use for student submissions. You may want to walk students through how to do this. You might also want to show students what it means to have a clean script file that will execute in full. <span>If you want to pair this lesson with a reading that goes a bit more in-depth, consider the first chapter of ModernDive: <a href="https://moderndive.com/v2/01-getting-started.html" class="uri">https://moderndive.com/v2/01-getting-started.html</a></span></p>
 </section>
 <section id="week-2-description-file-types-statar-companion-guide-part-2" class="level3">
 <h3 class="anchored" data-anchor-id="week-2-description-file-types-statar-companion-guide-part-2">Week 2: Description, File Types (<span><em>R</em></span> <em>Companion Guide</em> Part 2)</h3>
@@ -511,28 +529,30 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="week-4-working-with-qualitative-variables-r-companion-guide-part-4" class="level3">
 <h3 class="anchored" data-anchor-id="week-4-working-with-qualitative-variables-r-companion-guide-part-4">Week 4: Working with Qualitative Variables (<em>R Companion Guide</em> Part 4)</h3>
+<p>Note that if you are comparing to the <em>Stata Companion Guide</em>, the division of topics between parts 4 and 5 differs (whereas they tracked closely for Parts 1-3).</p>
 <p>Part 4 starts to introduce some ideas that will require a lot more study to really master. The first section introduces ggplot2, but the grammar of graphics is not really explained because I consider it too complicated for a lesson at this stage. So you may want to emphasize to students that they don’t need to follow the reasoning for all of this code to still make use of it. You might take this opportunity to discuss more generally the process of trying to adapt code chunks you find (e.g., through Google) to your particular project/situation.</p>
 <p>In the second section of Part 4, I introduce creating summary tables with the tidyverse, but I also don’t really expect students to be able to generate code like this themselves yet.</p>
 </section>
 <section id="week-5-data-management-and-qualitative-dependent-variables-r-companion-guide-part-5" class="level3">
 <h3 class="anchored" data-anchor-id="week-5-data-management-and-qualitative-dependent-variables-r-companion-guide-part-5">Week 5: Data Management and Qualitative Dependent Variables (<em>R Companion Guide</em> Part 5)</h3>
 <p>The main theme of Part 5 is data management, but that is such a big topic that this coverage is in no way comprehensive. It does fill in several more functions/examples for data manipulation that students may need for simple data projects. Currently, I have not split this up across three pages, but there are three distinct videos that effectively separate the Part 5 model script content into three sections.</p>
+<p>If you want to go deeper on this topic, the third chapter of ModernDive may be helpful: <a href="https://moderndive.com/v2/03-wrangling.html" class="uri">https://moderndive.com/v2/03-wrangling.html</a></p>
 </section>
 <section id="week-6-more-data-visualization-grammar-of-graphics" class="level3">
 <h3 class="anchored" data-anchor-id="week-6-more-data-visualization-grammar-of-graphics">Week 6: More Data Visualization (Grammar of Graphics)</h3>
-<p>The ordering of topics does not follow any particular logic for the five final weeks, so this can be moved around. One potential topic is a more systematic coverage of creating graphs with ggplot2: <a href="https://r4ds.hadley.nz/data-visualize.html" class="uri">https://r4ds.hadley.nz/data-visualize.html</a></p>
+<p>The ordering of topics does not follow any particular logic for the five final weeks, so this can be moved around. One potential topic is a more systematic coverage of creating graphs with ggplot2. ModernDive has a chapter that may be written at a good level for true intro students: <a href="https://moderndive.com/v2/02-visualization.html" class="uri">https://moderndive.com/v2/02-visualization.html</a></p>
 </section>
-<section id="week-7-regression-output-and-robust-standard-errors" class="level3">
-<h3 class="anchored" data-anchor-id="week-7-regression-output-and-robust-standard-errors">Week 7: Regression output and robust standard errors</h3>
-<p><a href="https://evalf21.classes.andrewheiss.com/example/standard-errors/" class="uri">https://evalf21.classes.andrewheiss.com/example/standard-errors/</a> (if that link ever dies, use the <a href="https://web.archive.org/web/20261024002246/https://evalf21.classes.andrewheiss.com/example/standard-errors/">Internet Archive version</a>)</p>
-</section>
-<section id="week-8-making-nice-tables" class="level3">
-<h3 class="anchored" data-anchor-id="week-8-making-nice-tables">Week 8: Making Nice Tables</h3>
+<section id="week-7-making-nice-tables" class="level3">
+<h3 class="anchored" data-anchor-id="week-7-making-nice-tables">Week 7: Making Nice Tables</h3>
 <p>There are several packages to choose from, but one option is stargazer. Many introductions are available, but this one from Princeton’s library looks promising (from a quick glance): <a href="https://libguides.princeton.edu/R-stargazer" class="uri">https://libguides.princeton.edu/R-stargazer</a></p>
 </section>
-<section id="week-9-r4ds-as-a-reference-tool" class="level3">
-<h3 class="anchored" data-anchor-id="week-9-r4ds-as-a-reference-tool">Week 9: <em>R4DS</em> as a Reference Tool</h3>
+<section id="week-8-r4ds-as-a-reference-tool" class="level3">
+<h3 class="anchored" data-anchor-id="week-8-r4ds-as-a-reference-tool">Week 8: <em>R4DS</em> as a Reference Tool</h3>
 <p>You can assign sections from <a href="https://r4ds.hadley.nz/"><em>R4DS</em></a> that are particularly relevant to whatever you are emphasizing in your class, while more generally discussing how to use the book as a reference tool (e.g., typing a function into the search bar).</p>
+</section>
+<section id="week-9-regression-output-and-robust-standard-errors" class="level3">
+<h3 class="anchored" data-anchor-id="week-9-regression-output-and-robust-standard-errors">Week 9: Regression output and robust standard errors</h3>
+<p><a href="https://evalf21.classes.andrewheiss.com/example/standard-errors/" class="uri">https://evalf21.classes.andrewheiss.com/example/standard-errors/</a> (if that link ever dies, use the <a href="https://web.archive.org/web/20261024002246/https://evalf21.classes.andrewheiss.com/example/standard-errors/">Internet Archive version</a>)</p>
 </section>
 <section id="week-10-plotting-predicted-values-from-regression-1" class="level3">
 <h3 class="anchored" data-anchor-id="week-10-plotting-predicted-values-from-regression-1">Week 10: Plotting Predicted Values from Regression</h3>
@@ -958,8 +978,8 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="./05-data-management.html" class="pagination-link" aria-label="Data Management, Qualitative Dependent Variables">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Data Management, Qualitative Dependent Variables</span>
+      <a href="./05-lab.html" class="pagination-link" aria-label="Put it into Practice">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Put it into Practice</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">

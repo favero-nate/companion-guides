@@ -1,6 +1,8 @@
 # Qualitative-Qualitative Relationships {.unnumbered}
 
 ::: {.content-visible when-profile="stata"}
+Note: The lessons in Part 5 are a continuation of the data work we saw in Part 4.
+
 {{< video https://youtu.be/rb7EV4fZ7DE >}}
 
 ## Key concepts/commands:
@@ -58,17 +60,6 @@ library(rio)
 library(gmodels)
 
 data <- import("https://learndata.net/nycschools.dta")
-
-# basic data processing needed to use this dataset, copied from Ch. 3:
-  # convert quantitative variables currently
-  # stored as characters to numbers
-  data <- data |> mutate(iep = parse_number(iep))
-  data <- data |> mutate(blackhispanic = parse_number(blackhispanic))
-  data <- data |> mutate(ell = parse_number(ell))
-  data <- data |> mutate(thgrmathela = parse_number(thgrmathela))
-  
-  # rename thgrmathela to something more descriptive
-  data <- data |> rename(combined_score = thgrmathela)
 
 # we can use the CrossTable function from gmodels to make crosstabs
 # first, we create a table using default settings:
@@ -144,4 +135,3 @@ data |>
   labs(y = "proportion", fill = "Grade")
 ```
 :::
-

@@ -10,9 +10,12 @@ book:
       - 04-qual-quant-comparisons.qmd
       - 04-regression.qmd
       - 04-lab.qmd
-    - part: "Part 5: Data Management"
+    - part: "Part 5: Data Management, Qualitative Dependent Variables"
       chapters:
       - 05-data-management.qmd
+      - 05-recoding.qmd
+      - 05-regression.qmd
+      - 05-lab.qmd
     - instructor-notes.qmd
   
 format:
