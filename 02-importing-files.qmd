@@ -10,7 +10,7 @@ You can download the zip file referenced in this lesson here: <https://learndata
 1.  `cd`: set the "working directory," which is the default folder on your computer in which Stata will look for files and output files
 
     ```         
-    cd "C:\Users\favero\OneDrive - american.edu\minus the math\companion guides\datasets\02\example files"
+    cd "C:\Users\favero\OneDrive - american.edu\example files"
     ```
 
 2.  `import excel`: read in an Excel document as a dataset

@@ -80,4 +80,18 @@ summary(lm(combined_score ~ district, data = data))
 # R will know to treat the variable as categorical
 summary(lm(combined_score ~ factor(district), data = data))
 ```
+
+## Key concepts/syntax:
+
+1.  `dummy_cols()`: create a set of dummy (binary) variables from a categorical variable, using the `fastDummies` package
+
+    ``` r
+    data <- data |> dummy_cols("schooltype")
+    ```
+
+2.  `factor()`: treat a variable as a factor (categorical variable)
+
+    ``` r
+    summary(lm(combined_score ~ factor(district), data = data))
+    ```
 :::

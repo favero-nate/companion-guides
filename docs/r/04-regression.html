@@ -510,6 +510,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
    
   <ul>
   <li><a href="#model-script" id="toc-model-script" class="nav-link active" data-scroll-target="#model-script">Model script</a></li>
+  <li><a href="#key-conceptssyntax" id="toc-key-conceptssyntax" class="nav-link" data-scroll-target="#key-conceptssyntax">Key concepts/syntax:</a></li>
   </ul>
 </nav>
     </div>
@@ -587,6 +588,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a><span class="co"># we can enclose the variable name with factor() so</span></span>
 <span id="cb1-46"><a href="#cb1-46" aria-hidden="true" tabindex="-1"></a><span class="co"># R will know to treat the variable as categorical</span></span>
 <span id="cb1-47"><a href="#cb1-47" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(<span class="fu">lm</span>(combined_score <span class="sc">~</span> <span class="fu">factor</span>(district), <span class="at">data =</span> data))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="key-conceptssyntax" class="level2">
+<h2 class="anchored" data-anchor-id="key-conceptssyntax">Key concepts/syntax:</h2>
+<ol type="1">
+<li><p><code>dummy_cols()</code>: create a set of dummy (binary) variables from a categorical variable, using the <code>fastDummies</code> package</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>data <span class="ot">&lt;-</span> data <span class="sc">|&gt;</span> <span class="fu">dummy_cols</span>(<span class="st">"schooltype"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p><code>factor()</code>: treat a variable as a factor (categorical variable)</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(<span class="fu">lm</span>(combined_score <span class="sc">~</span> <span class="fu">factor</span>(district), <span class="at">data =</span> data))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div></li>
+</ol>
 
 
 </section>

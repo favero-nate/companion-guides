@@ -1,8 +1,6 @@
 # Data Management {.unnumbered}
 
 ::: {.content-visible when-profile="r"}
-Among other topics, this lesson covers regression with a categorical (a.k.a., qualitative) dependent variable.
-
 {{< video https://youtu.be/f_XppNnRu7U >}}
 
 ## Model script
@@ -24,20 +22,27 @@ data <- data |>
 # create a table to check mapping of new variable to old one
 table(data$overallgrade, data$grade_factor, useNA = "ifany")
 
+# create dummy variables from the original string variable
 data <- data |>
   dummy_cols("overallgrade")
 
+# create a table to check how the coding of the first new
+# dummy variable compares to the original variable,
+# with NAs included in the table (to check how missing
+# data is handled)
 table(data$overallgrade, data$overallgrade_A, useNA = "ifany")
 
+# since NAs were handled incorrectly, drop these dummy
+# variables from the dataset and start over
 data <- data |>
   select(!overallgrade_:overallgrade_F)
 
-# using the fastDummies package, we can quickly convert a factor
-# variable to a set of binary variables (with NAs handled correctly)
+# let's instead try feeding the factor variable we created into
+# the dummy_cols function (so NAs are handled correctly)
 data <- data |>
   dummy_cols("grade_factor")
 
-# we can create a table to double-check what the coding looks
+# we again create a table to double-check what the coding looks
 # like for one of our new dummy variables
 table(data$overallgrade, data$grade_factor_A, useNA = "ifany")
 
@@ -46,5 +51,7 @@ table(data$overallgrade, data$grade_factor_A, useNA = "ifany")
 table(data$overallgrade, data$grade_factor_NA, useNA = "ifany")
 ```
 
+## Key concepts/commands:
 
+No new functions were introduced in this lesson. But whenever manipulating variables, remember to double-check whether you've correctly handled missing values (`NA` for numeric/factor variables; `""` for string variables). The `useNA` parameter of the `table()` function often helps with investigating this.
 :::

@@ -30,6 +30,16 @@
     ]
   },
   {
+    "objectID": "index.html#acknowledgements",
+    "href": "index.html#acknowledgements",
+    "title": "Stata Companion Guide",
+    "section": "Acknowledgements",
+    "text": "Acknowledgements\nI am grateful to Gül Sena Gökduman for research assistance in creating materials for this guide.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
     "objectID": "01-intro.html",
     "href": "01-intro.html",
     "title": "Introduction",
@@ -166,7 +176,7 @@
     "href": "02-importing-files.html#key-conceptscommands",
     "title": "Importing Files",
     "section": "",
-    "text": "cd: set the “working directory,” which is the default folder on your computer in which Stata will look for files and output files\ncd \"C:\\Users\\favero\\OneDrive - american.edu\\minus the math\\companion guides\\datasets\\02\\example files\"\nimport excel: read in an Excel document as a dataset\nimport excel using binge.xls, firstrow\nhelp: used to access Stata help files, often for a specific command\nhelp import excel\ninsheet: old command to read in a plain text file\ninsheet using binge.tab\nimport delimited: a newer way to read in a delimited plain text file\nimport delimited binge.csv",
+    "text": "cd: set the “working directory,” which is the default folder on your computer in which Stata will look for files and output files\ncd \"C:\\Users\\favero\\OneDrive - american.edu\\example files\"\nimport excel: read in an Excel document as a dataset\nimport excel using binge.xls, firstrow\nhelp: used to access Stata help files, often for a specific command\nhelp import excel\ninsheet: old command to read in a plain text file\ninsheet using binge.tab\nimport delimited: a newer way to read in a delimited plain text file\nimport delimited binge.csv",
     "crumbs": [
       "Part 2: Description, File Types",
       "Importing Files"
@@ -353,7 +363,7 @@
     "href": "04-qual-qual-comparisons.html#key-conceptscommands",
     "title": "Qualitative-Qualitative Relationships",
     "section": "",
-    "text": "col and row options with tab: show percentages by column/row in a two-way table\ntab schooltype overallgrade, col\ntitle() option: add a title at the top (of a graph)\ngraph bar, over(overallgrade) over(schooltype) title(\"Overall school grade by school type\")\nylabels() option: choose the y axis labels (for a graph)\ngraph bar, over(overallgrade) over(schooltype) ylabels(0 10 20 30)\n#(#)# where each # is replaced with a specific number: indicate a sequence of numbers, counting up by a fixed amount\ngraph bar, over(overallgrade) over(schooltype) ylabels(0(10)30)\nrows() option with a by() option: choose the number of rows to use\ngraph bar, over(overallgrade) by(schooltype, rows(1))\nstack asyvars percentage options: make a bar chart into a stacked bar chart\ngraph bar, over(overallgrade) over(schooltype) stack asyvars percentage",
+    "text": "col and row options with tab: show percentages by column/row in a two-way table\ntab schooltype overallgrade, col\ntitle() option: add a title at the top (of a graph)\ngraph bar, over(overallgrade) title(\"Overall school grade\")\nylabels() option: choose the y axis labels (for a graph)\ngraph bar, over(overallgrade) over(schooltype) ylabels(0 10 20 30)\n#(#)# where each # is replaced with a specific number: indicate a sequence of numbers, counting up by a fixed amount\ngraph bar, over(overallgrade) over(schooltype) ylabels(0(10)30)\nrows() option with a by() option: choose the number of rows to use\ngraph bar, over(overallgrade) by(schooltype, rows(1))\nstack asyvars percentage options: make a bar chart into a stacked bar chart\ngraph bar, over(overallgrade) over(schooltype) stack asyvars percentage",
     "crumbs": [
       "Part 5: Qualitative Variables",
       "Qualitative-Qualitative Relationships"
@@ -448,7 +458,7 @@
     "href": "instructor-notes.html",
     "title": "Instructor Notes",
     "section": "",
-    "text": "Sample course outline\nI’ve constructed this outline to span 10 weeks, since a typical 15 week course on introductory statistics may reserve some weeks for exams or other content.",
+    "text": "Sample course outline\nWhen it comes to terminology, I often refer to variables with unordered values as “qualitative,” although many sources instead prefer the terms “categorical” or “nominal” to refer to this variable type. You may want to flag this for students if my terminology doesn’t match what you normally use.\nI’ve constructed this outline to span 10 weeks, since a typical 15 week course on introductory statistics may reserve some weeks for exams or other content.",
     "crumbs": [
       "Instructor Notes"
     ]

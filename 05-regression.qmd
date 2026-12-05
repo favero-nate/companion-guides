@@ -1,7 +1,7 @@
 # Regression and Qualitative Dependent Variables {.unnumbered}
 
 ::: {.content-visible when-profile="r"}
-Among other topics, this lesson covers regression with a categorical (a.k.a., qualitative) dependent variable.
+This lesson covers regression with a categorical (a.k.a., qualitative) dependent variable.
 
 {{< video https://youtu.be/r68PtY3v5ZY >}}
 
@@ -70,6 +70,14 @@ data_non_elementary <- data |>
   filter(schooltype != "Elementary")
 summary(lm(grade_factor_A ~ combined_score, data = data_non_elementary))
 ```
+
+## Key concepts/syntax:
+
+1.  `confint()`: show confidence intervals for estimates
+
+    ``` r
+    confint(lm1)
+    ```
 
 
 :::

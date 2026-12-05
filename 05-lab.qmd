@@ -6,9 +6,9 @@ Now it's time to try things out for yourself. Complete each of the following ste
 Unless your instructor tells you otherwise, use an [do-file]{.content-visible when-profile="stata"}[R script]{.content-visible when-profile="r"} to execute all code needed to accomplish the following:
 :::
 
-1.  This exercise build directly on the one from Part 4. Once again, load in the Vulnerable Neighborhoods Survey dataset (`vns.dta`).[^04-lab-1] You can download it [here](https://learndata.net/vns.dta) and save it on your computer. [Or you can load the file directly into Stata through the Internet with the following URL: <https://learndata.net/vns.dta>]{.content-visible when-profile="stata"} [Or you can load the file directly into R through the Internet with the following URL: <https://learndata.net/vns.dta>]{.content-visible when-profile="r"}
+1.  This exercise build directly on the one from Part 4. Once again, load in the Vulnerable Neighborhoods Survey dataset (`vns.dta`).[^05-lab-1] You can download it [here](https://learndata.net/vns.dta) and save it on your computer. [Or you can load the file directly into Stata through the Internet with the following URL: <https://learndata.net/vns.dta>]{.content-visible when-profile="stata"} [Or you can load the file directly into R through the Internet with the following URL: <https://learndata.net/vns.dta>]{.content-visible when-profile="r"}
 
-[^04-lab-1]: This is a modified version of data obtained from Sønderskov and colleagues: <https://doi.org/10.17605/OSF.IO/62BV5> ([CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+[^05-lab-1]: This is a modified version of data obtained from Sønderskov and colleagues: <https://doi.org/10.17605/OSF.IO/62BV5> ([CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 
 ::: {.content-visible when-profile="stata"}
 2.  Create a two-way frequency table with percentages by column (or row) for the variables `perceived_discrim` and `gender`. Then, create one for `perceived_discrim` and `immstatus`.

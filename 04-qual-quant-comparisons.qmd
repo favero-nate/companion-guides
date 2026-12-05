@@ -106,7 +106,7 @@ data <- import("https://learndata.net/nycschools.dta")
 # create a table with summary statistics for combined_score by schooltype  
 describeBy(data$combined_score, group=data$schooltype)
 
-# an alternative way to create a similar table using tidyverse commands
+# an alternative way to create a similar table using tidyverse functions
 data |>
   group_by(schooltype) |> 
   summarize(
@@ -127,4 +127,42 @@ boxplot(combined_score ~ overallgrade, data = data)
 data_nonmissing_grade <- data |> filter(overallgrade != "")
 boxplot(combined_score ~ overallgrade, data = data_nonmissing_grade)
 ```
+
+## Key concepts/syntax:
+
+1.  `describeBy()`: compare means/medians across categories, using the `psych` package
+
+    ``` r
+    describeBy(data$combined_score, group=data$schooltype)
+    ```
+
+2.  `group_by()`: a `tidyverse` function to divide a dataset into groups (subsamples)[^04-qual-quant-comparisons-1]
+
+    ``` r
+    data |>
+      group_by(schooltype) |> 
+      summarize(
+        mean = mean(combined_score, na.rm = TRUE),
+      )
+    ```
+
+3.  `summarize()`: a `tidyverse` function to get summary statistics (descriptive statistics)[^04-qual-quant-comparisons-2]
+
+    ``` r
+    data |>
+      group_by(schooltype) |> 
+      summarize(
+        mean = mean(combined_score, na.rm = TRUE),
+      )
+    ```
+
+4.  `~`: this symbol (a "tilde") is used in R formula notation; it separates the dependent variable (which comes before `~`) from the independent variable (which comes after `~`)
+
+    ``` r
+    boxplot(combined_score ~ schooltype, data = data)
+    ```
 :::
+
+[^04-qual-quant-comparisons-1]: For more explanation, see <https://moderndive.com/v2/03-wrangling.html#sec-groupby> or <https://r4ds.hadley.nz/data-transform.html#group_by>
+
+[^04-qual-quant-comparisons-2]: For more explanation, see <https://moderndive.com/v2/03-wrangling.html#sec-summarize> or <https://r4ds.hadley.nz/data-transform.html#sec-summarize>

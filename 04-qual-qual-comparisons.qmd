@@ -16,7 +16,7 @@ Note: The lessons in Part 5 are a continuation of the data work we saw in Part 4
 2.  `title()` option: add a title at the top (of a graph)
 
     ```         
-    graph bar, over(overallgrade) over(schooltype) title("Overall school grade by school type")
+    graph bar, over(overallgrade) title("Overall school grade")
     ```
 
 3.  `ylabels()` option: choose the y axis labels (for a graph)
@@ -134,4 +134,33 @@ data |>
   geom_bar(position = "fill") +
   labs(y = "proportion", fill = "Grade")
 ```
+
+## Key concepts/syntax:
+
+1.  `describe()`: create a crosstab (contingency table), using the `gmodels` package
+
+    ``` r
+    CrossTable(data$schooltype, data$overallgrade)
+    ```
+
+2.  `ggplot()`: a `tidyverse` function for creating graphs that is very powerful but rather complicated[^04-qual-qual-comparisons-1]
+
+    ``` r
+    data |>
+      ggplot(aes(overallgrade)) +
+      geom_bar()
+    ```
+
+3.  `filter()`: a `tidyverse` function to select only certain observations (rows) from a dataset[^04-qual-qual-comparisons-2]
+
+    ``` r
+    data |>
+      filter(overallgrade != "") |>
+      ggplot(aes(overallgrade)) +
+      geom_bar()
+    ```
 :::
+
+[^04-qual-qual-comparisons-1]: For a more complete explanation, see <https://moderndive.com/v2/02-visualization.html>
+
+[^04-qual-qual-comparisons-2]: For more explanation, see <https://moderndive.com/v2/03-wrangling.html#sec-filter>

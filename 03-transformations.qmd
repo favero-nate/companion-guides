@@ -147,7 +147,7 @@ data <- data |> relocate(z_ell, .after = ell)
     ```
 :::
 
-[^03-transformations-1]: For a more complete explanation, see <https://r4ds.hadley.nz/data-transform.html#sec-the-pipe>
+[^03-transformations-1]: For a more complete explanation, see <https://moderndive.com/v2/03-wrangling.html#sec-piping> or <https://r4ds.hadley.nz/data-transform.html#sec-the-pipe>
 
 [^03-transformations-2]: For more explanation of this and most other functions used in this section, see <https://r4ds.hadley.nz/data-transform.html#columns>
 

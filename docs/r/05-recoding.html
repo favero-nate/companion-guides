@@ -510,6 +510,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
    
   <ul>
   <li><a href="#model-script" id="toc-model-script" class="nav-link active" data-scroll-target="#model-script">Model script</a></li>
+  <li><a href="#key-conceptssyntax" id="toc-key-conceptssyntax" class="nav-link" data-scroll-target="#key-conceptssyntax">Key concepts/syntax:</a></li>
   </ul>
 </nav>
     </div>
@@ -536,7 +537,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>Among other topics, this lesson covers regression with a categorical (a.k.a., qualitative) dependent variable.</p>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/TdrgXQ0_rcY" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
 <section id="model-script" class="level2">
 <h2 class="anchored" data-anchor-id="model-script">Model script</h2>
@@ -561,8 +561,20 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a><span class="co"># create a table to check mapping of new variable to old one</span></span>
 <span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a><span class="fu">table</span>(data<span class="sc">$</span>overallgrade, data<span class="sc">$</span>grade_A, <span class="at">useNA =</span> <span class="st">"ifany"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="key-conceptssyntax" class="level2">
+<h2 class="anchored" data-anchor-id="key-conceptssyntax">Key concepts/syntax:</h2>
+<ol type="1">
+<li><code>case_when()</code>: a powerful but somewhat complex <code>tidyverse</code> function for recoding variables<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></li>
+</ol>
 
 
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>For more explanation, see <a href="https://moderndive.com/v2/93-appendixC.html#sec-appendix-changing-values" class="uri">https://moderndive.com/v2/93-appendixC.html#sec-appendix-changing-values</a> or <a href="https://r4ds.hadley.nz/logicals.html#case_when" class="uri">https://r4ds.hadley.nz/logicals.html#case_when</a><a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
 </section>
 
 </main> <!-- /main -->
