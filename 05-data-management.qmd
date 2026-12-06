@@ -51,7 +51,7 @@ table(data$overallgrade, data$grade_factor_A, useNA = "ifany")
 table(data$overallgrade, data$grade_factor_NA, useNA = "ifany")
 ```
 
-## Key concepts/commands:
+## Key concepts/syntax:
 
 No new functions were introduced in this lesson. But whenever manipulating variables, remember to double-check whether you've correctly handled missing values (`NA` for numeric/factor variables; `""` for string variables). The `useNA` parameter of the `table()` function often helps with investigating this.
 :::

@@ -537,7 +537,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>This lesson covers relationships between two categorical (a.k.a., qualitative) variables.</p>
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/AfEqU-5EWhE" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
 <section id="model-script" class="level2">
 <h2 class="anchored" data-anchor-id="model-script">Model script</h2>
@@ -637,6 +636,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(overallgrade <span class="sc">!=</span> <span class="st">""</span>) <span class="sc">|&gt;</span></span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(overallgrade)) <span class="sc">+</span></span>
 <span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_bar</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p><code>!=</code>: means “not equal” (the exclamation point means “not”)</p>
+<pre><code>data |&gt;
+  filter(overallgrade != "") |&gt;
+  ggplot(aes(overallgrade)) +
+  geom_bar()</code></pre></li>
 </ol>
 
 

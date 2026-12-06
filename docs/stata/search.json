@@ -14,7 +14,7 @@
     "href": "index.html#contents",
     "title": "Stata Companion Guide",
     "section": "Contents",
-    "text": "Contents\nThe main contents of this site will consist of videos you can watch, organized into four parts that can be taught alone or alongside the first several chapters of Statistics Minus the Math. Each part has 2-3 videos, followed by an exercise where you can try out what you just learned with a new dataset.\nBelow each video, there is a list of key concepts/commands from the video, along with examples of the commands being used.",
+    "text": "Contents\nThe main contents of this site will consist of videos you can watch, organized into five parts you can study on their own or alongside the first several chapters of Statistics Minus the Math. Each part has 2-3 videos, followed by an exercise where you can try out what you just learned with a new dataset.\nBelow each video, there is a list of key concepts/commands from the video, along with examples of the commands being used.",
     "crumbs": [
       "Preface"
     ]
@@ -297,7 +297,7 @@
     "href": "04-stata-qual-quant-comparisons-section-1.html#key-conceptscommands",
     "title": "Qualitative-Quantitative Relationships",
     "section": "",
-    "text": "clear all: empty out not just the current dataset but also other things stored in Stata’s memory\nclear all\nbys: repeat a command for different subsets of the data\nbys schooltype: sum combined_score, detail\nover() option: for many graphs, allows for grouping by a qualitative variable\ngraph box combined_score, over(schooltype)\nencode: create a numeric version of a string variable\nencode overallgrade, gen(grade_factor)\nreplace: change (some) values for a variable\nreplace grade_A = 1 if overallgrade == \"A\"\nif: impose a restriction on a command (e.g., only apply to certain observations)\nreplace grade_A = 1 if overallgrade == \"A\"\n==: check whether two things are equal\nreplace grade_A = 1 if overallgrade == \"A\"\n!=: means “not equal” (the exclamation point means “not”)\nreplace grade_A = 0 if overallgrade != \"A\" & overallgrade != \"\"\nmissing option with tab: include missing values in frequency table\ntab overallgrade grade_A, missing\ngen() option with tab: create binary variables indicating each value from a frequency table\ntab overallgrade, gen(grade_)\nsave: save the current dataset\nsave \"nycschools_modified.dta\", replace",
+    "text": "clear all: empty out not just the current dataset but also other things stored in Stata’s memory\nclear all\nbys: repeat a command for different subsets of the data\nbys schooltype: sum combined_score, detail\nover() option: for many graphs, allows for grouping by a qualitative variable\ngraph box combined_score, over(schooltype)\nencode: create a numeric version of a string variable\nencode overallgrade, gen(grade_factor)\nreplace: change (some) values for a variable\nreplace grade_A = 1 if overallgrade == \"A\"\nif: impose a restriction on a command (e.g., only apply to certain observations)\nreplace grade_A = 1 if overallgrade == \"A\"\n==: check whether two things are equal\nreplace grade_A = 1 if overallgrade == \"A\"\n!=: means “not equal” (the exclamation point means “not”)\nreplace grade_A = 0 if overallgrade != \"A\" & overallgrade != \"\"\nmissing option with tab: include missing values in frequency table\ntab overallgrade grade_A, missing",
     "crumbs": [
       "Part 4: Comparing Means/Medians, Data Management",
       "Qualitative-Quantitative Relationships"
@@ -458,7 +458,7 @@
     "href": "instructor-notes.html",
     "title": "Instructor Notes",
     "section": "",
-    "text": "Sample course outline\nWhen it comes to terminology, I often refer to variables with unordered values as “qualitative,” although many sources instead prefer the terms “categorical” or “nominal” to refer to this variable type. You may want to flag this for students if my terminology doesn’t match what you normally use.\nI’ve constructed this outline to span 10 weeks, since a typical 15 week course on introductory statistics may reserve some weeks for exams or other content.",
+    "text": "Sample course outline\nTerminology note: I often refer to variables with unordered values as “qualitative,” although many sources instead prefer the terms “categorical” or “nominal.” You may want to flag for students if my terminology doesn’t match yours.\nI’ve constructed this outline to span 10 weeks, since a typical 15 week course on introductory statistics may reserve some weeks for exams or other content.",
     "crumbs": [
       "Instructor Notes"
     ]

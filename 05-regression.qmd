@@ -1,8 +1,6 @@
 # Regression and Qualitative Dependent Variables {.unnumbered}
 
 ::: {.content-visible when-profile="r"}
-This lesson covers regression with a categorical (a.k.a., qualitative) dependent variable.
-
 {{< video https://youtu.be/r68PtY3v5ZY >}}
 
 ## Model script

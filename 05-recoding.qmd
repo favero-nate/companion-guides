@@ -32,6 +32,9 @@ table(data$overallgrade, data$grade_A, useNA = "ifany")
 ## Key concepts/syntax:
 
 1.  `case_when()`: a powerful but somewhat complex `tidyverse` function for recoding variables[^05-recoding-1]
+
+2.  `==`: check whether two things are equal (whereas a single equal sign tells R to make them be equal)
+
 :::
 
 [^05-recoding-1]: For more explanation, see <https://moderndive.com/v2/93-appendixC.html#sec-appendix-changing-values> or <https://r4ds.hadley.nz/logicals.html#case_when>

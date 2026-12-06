@@ -14,7 +14,7 @@
     "href": "index.html#contents",
     "title": "R Companion Guide",
     "section": "Contents",
-    "text": "Contents\nThe main contents of this site will consist of videos you can watch, organized into five parts that can be taught alone or alongside the first several chapters of Statistics Minus the Math. Each part has 2-3 videos, followed by an exercise where you can try out what you just learned with a new dataset.\nBelow each video, you’ll see a model script. Parts 1-3 also include a list of key concepts and syntax that will be helpful to know.",
+    "text": "Contents\nThe main contents of this site will consist of videos you can watch, organized into five parts you can study on their own or alongside the first several chapters of Statistics Minus the Math. Each part has 2-3 videos, followed by an exercise where you can try out what you just learned with a new dataset.\nBelow each video, you’ll see a model script and a list of key concepts/syntax for that lesson.",
     "crumbs": [
       "Preface"
     ]
@@ -34,7 +34,7 @@
     "href": "index.html#accessing-r",
     "title": "R Companion Guide",
     "section": "Accessing R",
-    "text": "Accessing R\nI assume you will be executing R code using Positron or RStudio. I use Positron in the video demonstrations. However, RStudio is a bit simpler (and therefore arguably better for beginners).\nYou have two options for how to get these programs running:\n\nYou can download and install both R and Positron/RStudio on your computer. There are several installation guides available online, such as this one: https://moderndive.com/1-getting-started.html\nYou can use Positron/RStudio in a web browser through Posit Cloud, which offers free accounts with limited features: https://posit.cloud/",
+    "text": "Accessing R\nI assume you will be executing R code using Positron or RStudio. I use Positron in the video demonstrations. However, RStudio is a bit simpler (and therefore arguably better for beginners).\nYou have two options for how to get these programs running:\n\nYou can download and install both R and Positron/RStudio on your computer. There are several installation guides available online, such as this one: https://moderndive.com/1-getting-started.html\nAlternatively, you can use Positron/RStudio in a web browser through Posit Cloud, which offers free accounts with limited features: https://posit.cloud/",
     "crumbs": [
       "Preface"
     ]
@@ -395,7 +395,7 @@
     "href": "04-qual-qual-comparisons.html",
     "title": "Qualitative-Qualitative Relationships",
     "section": "",
-    "text": "Model script\nThis lesson covers relationships between two categorical (a.k.a., qualitative) variables.",
+    "text": "Model script",
     "crumbs": [
       "Part 4: Qualitative Variables",
       "Qualitative-Qualitative Relationships"
@@ -417,7 +417,7 @@
     "href": "04-qual-qual-comparisons.html#key-conceptssyntax",
     "title": "Qualitative-Qualitative Relationships",
     "section": "Key concepts/syntax:",
-    "text": "Key concepts/syntax:\n\ndescribe(): create a crosstab (contingency table), using the gmodels package\nCrossTable(data$schooltype, data$overallgrade)\nggplot(): a tidyverse function for creating graphs that is very powerful but rather complicated1\ndata |&gt;\n  ggplot(aes(overallgrade)) +\n  geom_bar()\nfilter(): a tidyverse function to select only certain observations (rows) from a dataset2\ndata |&gt;\n  filter(overallgrade != \"\") |&gt;\n  ggplot(aes(overallgrade)) +\n  geom_bar()",
+    "text": "Key concepts/syntax:\n\ndescribe(): create a crosstab (contingency table), using the gmodels package\nCrossTable(data$schooltype, data$overallgrade)\nggplot(): a tidyverse function for creating graphs that is very powerful but rather complicated1\ndata |&gt;\n  ggplot(aes(overallgrade)) +\n  geom_bar()\nfilter(): a tidyverse function to select only certain observations (rows) from a dataset2\ndata |&gt;\n  filter(overallgrade != \"\") |&gt;\n  ggplot(aes(overallgrade)) +\n  geom_bar()\n!=: means “not equal” (the exclamation point means “not”)\ndata |&gt;\n  filter(overallgrade != \"\") |&gt;\n  ggplot(aes(overallgrade)) +\n  geom_bar()",
     "crumbs": [
       "Part 4: Qualitative Variables",
       "Qualitative-Qualitative Relationships"
@@ -439,7 +439,7 @@
     "href": "04-qual-quant-comparisons.html",
     "title": "Qualitative-Quantitative Relationships",
     "section": "",
-    "text": "Model script\nThis lesson covers relationships between categorical (a.k.a., qualitative) variables and quantitative variables.",
+    "text": "Model script",
     "crumbs": [
       "Part 4: Qualitative Variables",
       "Qualitative-Quantitative Relationships"
@@ -483,7 +483,7 @@
     "href": "04-regression.html",
     "title": "Regression with Qualitative Variables",
     "section": "",
-    "text": "Model script\nThis lesson covers regression with a categorical (a.k.a., qualitative) independent variable.",
+    "text": "Model script",
     "crumbs": [
       "Part 4: Qualitative Variables",
       "Regression with Qualitative Variables"
@@ -494,7 +494,7 @@
     "href": "04-regression.html#model-script",
     "title": "Regression with Qualitative Variables",
     "section": "",
-    "text": "#install.packages(\"tidyverse\")  # uncomment if tidyverse not installed\n#install.packages(\"rio\")  # uncomment if rio not installed\n#install.packages(\"fastDummies\")  # uncomment if fastDummies not installed\nlibrary(tidyverse)\nlibrary(rio)\nlibrary(fastDummies)\n\ndata &lt;- import(\"https://learndata.net/nycschools.dta\")\n\n# basic data processing needed to use this dataset, copied from Part 3:\n  # convert quantitative variables currently\n  # stored as characters to numbers\n  data &lt;- data |&gt; mutate(thgrmathela = parse_number(thgrmathela))\n  \n  # rename thgrmathela to something more descriptive\n  data &lt;- data |&gt; rename(combined_score = thgrmathela)\n\n# for a string variable, it can be directly included\n# in a regression as a categorical independent variable\nsummary(lm(combined_score ~ schooltype, data = data))\n\n# if I want more control over how the categorical \n# variable is handled in the regression, I can use\n# the fastDummies package to create a set of dummy\n# variables from my categorical variable, and then\n# I can enter these variables directly into the \n# regression (note: the variable schooltype_K-8 has\n# a hyphen in it, which requires referring to it as \n# `schooltype_K-8`)\ndata &lt;- data |&gt; dummy_cols(\"schooltype\")\nsummary(lm(combined_score ~ schooltype_Elementary + \n  `schooltype_K-8` + schooltype_Middle, data = data))\n\n# I can see how my results look different if I \n# change the reference category by leaving out one\n# category\nsummary(lm(combined_score ~ schooltype_Elementary + \n  schooltype_Middle, data = data))\n\n# if a categorical variable is stored numerically, it\n# will be (incorrectly) treated as a quantitative variable\n# by default in a regression:\nsummary(lm(combined_score ~ district, data = data))\n\n# we can enclose the variable name with factor() so\n# R will know to treat the variable as categorical\nsummary(lm(combined_score ~ factor(district), data = data))",
+    "text": "#install.packages(\"tidyverse\")  # uncomment if tidyverse not installed\n#install.packages(\"rio\")  # uncomment if rio not installed\n#install.packages(\"fastDummies\")  # uncomment if fastDummies not installed\nlibrary(tidyverse)\nlibrary(rio)\nlibrary(fastDummies)\n\ndata &lt;- import(\"https://learndata.net/nycschools.dta\")\n\n# basic data processing needed to use this dataset, copied from Part 3:\n  # convert quantitative variables currently\n  # stored as characters to numbers\n  data &lt;- data |&gt; mutate(thgrmathela = parse_number(thgrmathela))\n  \n  # rename thgrmathela to something more descriptive\n  data &lt;- data |&gt; rename(combined_score = thgrmathela)\n\n# for a string variable, it can be directly included\n# in a regression as a qualitative independent variable\nsummary(lm(combined_score ~ schooltype, data = data))\n\n# if I want more control over how the qualitative \n# variable is handled in the regression, I can use\n# the fastDummies package to create a set of dummy\n# variables from my qualitative variable, and then\n# I can enter these variables directly into the \n# regression (note: the variable schooltype_K-8 has\n# a hyphen in it, which requires referring to it as \n# `schooltype_K-8`)\ndata &lt;- data |&gt; dummy_cols(\"schooltype\")\nsummary(lm(combined_score ~ schooltype_Elementary + \n  `schooltype_K-8` + schooltype_Middle, data = data))\n\n# I can see how my results look different if I \n# change the reference category by leaving out one\n# category\nsummary(lm(combined_score ~ schooltype_Elementary + \n  schooltype_Middle, data = data))\n\n# if a qualitative variable is stored numerically, it\n# will be (incorrectly) treated as a quantitative variable\n# by default in a regression:\nsummary(lm(combined_score ~ district, data = data))\n\n# we can enclose the variable name with factor() so\n# R will know to treat the variable as qualitative\nsummary(lm(combined_score ~ factor(district), data = data))",
     "crumbs": [
       "Part 4: Qualitative Variables",
       "Regression with Qualitative Variables"
@@ -505,7 +505,7 @@
     "href": "04-regression.html#key-conceptssyntax",
     "title": "Regression with Qualitative Variables",
     "section": "Key concepts/syntax:",
-    "text": "Key concepts/syntax:\n\ndummy_cols(): create a set of dummy (binary) variables from a categorical variable, using the fastDummies package\ndata &lt;- data |&gt; dummy_cols(\"schooltype\")\nfactor(): treat a variable as a factor (categorical variable)\nsummary(lm(combined_score ~ factor(district), data = data))",
+    "text": "Key concepts/syntax:\n\ndummy_cols(): create a set of dummy (binary) variables from a qualitative (categorical) variable, using the fastDummies package\ndata &lt;- data |&gt; dummy_cols(\"schooltype\")\nfactor(): treat a variable as a factor (qualitative variable)\nsummary(lm(combined_score ~ factor(district), data = data))",
     "crumbs": [
       "Part 4: Qualitative Variables",
       "Regression with Qualitative Variables"
@@ -556,11 +556,11 @@
     ]
   },
   {
-    "objectID": "05-data-management.html#key-conceptscommands",
-    "href": "05-data-management.html#key-conceptscommands",
+    "objectID": "05-data-management.html#key-conceptssyntax",
+    "href": "05-data-management.html#key-conceptssyntax",
     "title": "Data Management",
-    "section": "Key concepts/commands:",
-    "text": "Key concepts/commands:\nNo new functions were introduced in this lesson. But whenever manipulating variables, remember to double-check whether you’ve correctly handled missing values (NA for numeric/factor variables; \"\" for string variables). The useNA parameter of the table() function often helps with investigating this.",
+    "section": "Key concepts/syntax:",
+    "text": "Key concepts/syntax:\nNo new functions were introduced in this lesson. But whenever manipulating variables, remember to double-check whether you’ve correctly handled missing values (NA for numeric/factor variables; \"\" for string variables). The useNA parameter of the table() function often helps with investigating this.",
     "crumbs": [
       "Part 5: Data Management, Qualitative Dependent Variables",
       "Data Management"
@@ -593,7 +593,7 @@
     "href": "05-recoding.html#key-conceptssyntax",
     "title": "Recoding Variables",
     "section": "Key concepts/syntax:",
-    "text": "Key concepts/syntax:\n\ncase_when(): a powerful but somewhat complex tidyverse function for recoding variables1",
+    "text": "Key concepts/syntax:\n\ncase_when(): a powerful but somewhat complex tidyverse function for recoding variables1\n==: check whether two things are equal (whereas a single equal sign tells R to make them be equal)",
     "crumbs": [
       "Part 5: Data Management, Qualitative Dependent Variables",
       "Recoding Variables"
@@ -615,7 +615,7 @@
     "href": "05-regression.html",
     "title": "Regression and Qualitative Dependent Variables",
     "section": "",
-    "text": "Model script\nThis lesson covers regression with a categorical (a.k.a., qualitative) dependent variable.",
+    "text": "Model script",
     "crumbs": [
       "Part 5: Data Management, Qualitative Dependent Variables",
       "Regression and Qualitative Dependent Variables"
@@ -670,7 +670,7 @@
     "href": "instructor-notes.html",
     "title": "Instructor Notes",
     "section": "",
-    "text": "Sample course outline\nWhen it comes to terminology, I often refer to variables with unordered values as “qualitative,” although many sources instead prefer the terms “categorical” or “nominal” to refer to this variable type. You may want to flag this for students if my terminology doesn’t match what you normally use.\nI’ve constructed this outline to span 10 weeks, since a typical 15 week course on introductory statistics may reserve some weeks for exams or other content.",
+    "text": "Sample course outline\nTerminology note: I often refer to variables with unordered values as “qualitative,” although many sources instead prefer the terms “categorical” or “nominal.” You may want to flag for students if my terminology doesn’t match yours.\nI’ve constructed this outline to span 10 weeks, since a typical 15 week course on introductory statistics may reserve some weeks for exams or other content.",
     "crumbs": [
       "Instructor Notes"
     ]

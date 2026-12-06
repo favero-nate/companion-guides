@@ -45,8 +45,6 @@ Note: The lessons in Part 5 are a continuation of the data work we saw in Part 4
 :::
 
 ::: {.content-visible when-profile="r"}
-This lesson covers relationships between two categorical (a.k.a., qualitative) variables.
-
 {{< video https://youtu.be/AfEqU-5EWhE >}}
 
 ## Model script
@@ -154,6 +152,15 @@ data |>
 3.  `filter()`: a `tidyverse` function to select only certain observations (rows) from a dataset[^04-qual-qual-comparisons-2]
 
     ``` r
+    data |>
+      filter(overallgrade != "") |>
+      ggplot(aes(overallgrade)) +
+      geom_bar()
+    ```
+
+8.  `!=`: means "not equal" (the exclamation point means "not")
+
+    ```         
     data |>
       filter(overallgrade != "") |>
       ggplot(aes(overallgrade)) +

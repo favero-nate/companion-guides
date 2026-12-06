@@ -79,8 +79,6 @@ There are two videos that go with this page:
 :::
 
 ::: {.content-visible when-profile="r"}
-This lesson covers relationships between categorical (a.k.a., qualitative) variables and quantitative variables.
-
 {{< video https://youtu.be/ZbbfcOatoiU >}}
 
 ## Model script

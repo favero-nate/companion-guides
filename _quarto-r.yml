@@ -22,3 +22,4 @@ format:
   pdf:
     documentclass: scrreprt
     toc-depth: 1
+    number-sections: false

@@ -58,16 +58,4 @@
     ```         
     tab overallgrade grade_A, missing
     ```
-
-10. `gen()` option with `tab`: create binary variables indicating each value from a frequency table
-
-    ```         
-    tab overallgrade, gen(grade_)
-    ```
-
-11. `save`: save the current dataset
-
-    ```         
-    save "nycschools_modified.dta", replace
-    ```
 :::

@@ -25,8 +25,6 @@
 :::
 
 ::: {.content-visible when-profile="r"}
-This lesson covers regression with a categorical (a.k.a., qualitative) independent variable.
-
 {{< video https://youtu.be/BG5gtvEzzjQ >}}
 
 ## Model script
@@ -50,13 +48,13 @@ data <- import("https://learndata.net/nycschools.dta")
   data <- data |> rename(combined_score = thgrmathela)
 
 # for a string variable, it can be directly included
-# in a regression as a categorical independent variable
+# in a regression as a qualitative independent variable
 summary(lm(combined_score ~ schooltype, data = data))
 
-# if I want more control over how the categorical 
+# if I want more control over how the qualitative 
 # variable is handled in the regression, I can use
 # the fastDummies package to create a set of dummy
-# variables from my categorical variable, and then
+# variables from my qualitative variable, and then
 # I can enter these variables directly into the 
 # regression (note: the variable schooltype_K-8 has
 # a hyphen in it, which requires referring to it as 
@@ -71,25 +69,25 @@ summary(lm(combined_score ~ schooltype_Elementary +
 summary(lm(combined_score ~ schooltype_Elementary + 
   schooltype_Middle, data = data))
 
-# if a categorical variable is stored numerically, it
+# if a qualitative variable is stored numerically, it
 # will be (incorrectly) treated as a quantitative variable
 # by default in a regression:
 summary(lm(combined_score ~ district, data = data))
 
 # we can enclose the variable name with factor() so
-# R will know to treat the variable as categorical
+# R will know to treat the variable as qualitative
 summary(lm(combined_score ~ factor(district), data = data))
 ```
 
 ## Key concepts/syntax:
 
-1.  `dummy_cols()`: create a set of dummy (binary) variables from a categorical variable, using the `fastDummies` package
+1.  `dummy_cols()`: create a set of dummy (binary) variables from a qualitative (categorical) variable, using the `fastDummies` package
 
     ``` r
     data <- data |> dummy_cols("schooltype")
     ```
 
-2.  `factor()`: treat a variable as a factor (categorical variable)
+2.  `factor()`: treat a variable as a factor (qualitative variable)
 
     ``` r
     summary(lm(combined_score ~ factor(district), data = data))

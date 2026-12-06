@@ -1,6 +1,6 @@
 # Instructor Notes {.unnumbered}
 
-When it comes to terminology, I often refer to variables with unordered values as "qualitative," although many sources instead prefer the terms "categorical" or "nominal" to refer to this variable type. You may want to flag this for students if my terminology doesn't match what you normally use.
+Terminology note: I often refer to variables with unordered values as "qualitative," although many sources instead prefer the terms "categorical" or "nominal." You may want to flag for students if my terminology doesn't match yours.
 
 ## Sample course outline
 

@@ -517,10 +517,6 @@ ul.task-list li input[type="checkbox"] {
 <pre><code>replace grade_A = 0 if overallgrade != "A" &amp; overallgrade != ""</code></pre></li>
 <li><p><code>missing</code> option with <code>tab</code>: include missing values in frequency table</p>
 <pre><code>tab overallgrade grade_A, missing</code></pre></li>
-<li><p><code>gen()</code> option with <code>tab</code>: create binary variables indicating each value from a frequency table</p>
-<pre><code>tab overallgrade, gen(grade_)</code></pre></li>
-<li><p><code>save</code>: save the current dataset</p>
-<pre><code>save "nycschools_modified.dta", replace</code></pre></li>
 </ol>
 
 
