@@ -1,6 +1,6 @@
 # Put it into Practice {.unnumbered}
 
-Now it's time to try things out for yourself. Complete each of the following steps, based on what we learned in this chapter.
+Now it's time to try things out for yourself. Complete each of the following steps, based on what we learned in this unit. As you work with the dataset, it may be helpful to examine its [codebook](codebooks/posts_codebook.pdf).
 
 ::: {.content-visible when-profile="stata"}
 Unless your instructor tells you otherwise, use a do-file to execute all commands needed to accomplish the following:
@@ -11,7 +11,7 @@ Unless your instructor tells you otherwise, use a do-file to execute all command
 ::: {.content-visible when-profile="r"}
 Unless your instructor tells you otherwise, use an R script to execute all code needed to accomplish the following:
 
-1.  Load in the social media posts dataset (`posts.csv` or `posts.Rds`). You can download it [here (csv)](https://learndata.net/posts.csv) or [here (Rds)](https://learndata.net/posts.Rds) and save it on your computer. Or you can load the file directly into R through the web at the following URL: <https://learndata.net/posts.csv>
+1.  Load in the social media posts dataset (`posts.csv`). You can download it [here (csv)](https://learndata.net/posts.csv) and save it on your computer. Or you can load the file directly into R through the web at the following URL: <https://learndata.net/posts.csv>
 :::
 
 2.  Select four variables to examine. Make sure to choose at least one qualitative (or ordinal) variable and one quantitative variable. Note that binary variables (with values of only 0 and 1) are considered qualitative variables.

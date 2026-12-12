@@ -1,6 +1,6 @@
 # Put it into Practice {.unnumbered}
 
-Now it's time to try things out for yourself. Complete each of the following steps, based on what we learned in this chapter.
+Now it's time to try things out for yourself. Complete each of the following steps, based on what we learned in this unit. As you work with the dataset, it may be helpful to examine its [codebook](codebooks/development_codebook.pdf).
 
 ::: {.content-visible unless-profile="excel"}
 Unless your instructor tells you otherwise, use an [do-file]{.content-visible when-profile="stata"}[R script]{.content-visible when-profile="r"} to execute all code needed to accomplish the following (note: step 1 can be completed outside of [Stata]{.content-visible when-profile="stata"}[R]{.content-visible when-profile="r"}):

@@ -18,7 +18,7 @@ If you wish to download a PDF of the text from this guide, one is available here
 
 ## Contents
 
-The main contents of this site will consist of videos you can watch, organized into five parts you can study on their own or alongside the first several chapters of *Statistics Minus the Math*. Each part has 2-3 videos, followed by an exercise where you can try out what you just learned with a new dataset.
+The main content of this site consists of video demonstrations, organized into five units you can study on their own or alongside the first several chapters of [*Statistics Minus the Math*](https://minusthemath.com/2e/). Each unit has 2-3 lessons (videos), followed by an exercise where you can try out what you just learned with a new dataset.
 
 ::: {.content-visible when-profile="stata"}
 Below each video, there is a list of key concepts/commands from the video, along with examples of the commands being used.

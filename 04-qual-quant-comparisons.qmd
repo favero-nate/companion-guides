@@ -79,6 +79,8 @@ There are two videos that go with this page:
 :::
 
 ::: {.content-visible when-profile="r"}
+Note: This video describes "categorical" variables, also known as "qualitative" variables.
+
 {{< video https://youtu.be/ZbbfcOatoiU >}}
 
 ## Model script

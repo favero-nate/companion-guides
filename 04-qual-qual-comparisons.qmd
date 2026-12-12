@@ -45,6 +45,8 @@ Note: The lessons in Part 5 are a continuation of the data work we saw in Part 4
 :::
 
 ::: {.content-visible when-profile="r"}
+Note: This video describes "categorical" variables, also known as "qualitative" variables.
+
 {{< video https://youtu.be/AfEqU-5EWhE >}}
 
 ## Model script

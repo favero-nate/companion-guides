@@ -1,6 +1,8 @@
 # Regression and Qualitative Dependent Variables {.unnumbered}
 
 ::: {.content-visible when-profile="r"}
+Note: This video describes "categorical" variables, also known as "qualitative" variables.
+
 {{< video https://youtu.be/r68PtY3v5ZY >}}
 
 ## Model script
