@@ -1,7 +1,7 @@
 # Qualitative-Qualitative Relationships {.unnumbered}
 
 ::: {.content-visible when-profile="stata"}
-Note: The lessons in Part 5 are a continuation of the data work we saw in Part 4.
+Note: The lessons in Unit 5 are a continuation of the data work we saw in Unit 4.
 
 {{< video https://youtu.be/rb7EV4fZ7DE >}}
 

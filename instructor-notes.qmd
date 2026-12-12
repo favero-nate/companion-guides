@@ -12,7 +12,7 @@ I've constructed this outline to span 10 weeks, since a typical 15 week course o
 
 You might want to show students what it means to have a clean script file that will execute in full. [If you want to pair this lesson with a reading that goes a bit more in-depth, consider the first chapter of ModernDive: <https://moderndive.com/v2/01-getting-started.html>]{.content-visible when-profile="r"}
 
-### Week 2: Description, File Types ([*Stata*]{.content-visible when-profile="stata"}[*R*]{.content-visible when-profile="r"} *Companion Guide* Unit2)
+### Week 2: Description, File Types ([*Stata*]{.content-visible when-profile="stata"}[*R*]{.content-visible when-profile="r"} *Companion Guide* Unit 2)
 
 Especially relevant to this unit, many students struggle with basic file management. You might want to spend some time showing them what it looks like to have a good folder structure for data work (e.g., using the cloud file storage system provided by your school).
 
@@ -22,12 +22,12 @@ Note that setting the working directory (through point-and-click) is much simple
 As an alternative to using the `psych` package for descriptive statistics, you might consider `skimr`: <https://docs.ropensci.org/skimr/>
 :::
 
-### Week 3: Transformations, Associations ([*Stata*]{.content-visible when-profile="stata"}[*R*]{.content-visible when-profile="r"} *Companion Guide* Unit3)
+### Week 3: Transformations, Associations ([*Stata*]{.content-visible when-profile="stata"}[*R*]{.content-visible when-profile="r"} *Companion Guide* Unit 3)
 
 I designed the "Put it into Practice" assignment with the intention that students would get some practice doing transformations and regressions in software. The actual transformations and regressions they perform may not be very useful/informative. Still, this exercise can set the scene for a follow-up discussion in class (e.g., comparing regression results from standardized vs. unstandardized variables).
 
 ::: {.content-visible when-profile="stata"}
-### Week 4: Recoding Variables and Comparing Means/Medians (*Stata Companion Guide* Unit4)
+### Week 4: Recoding Variables and Comparing Means/Medians (*Stata Companion Guide* Unit 4)
 
 Note that if you are comparing to the *R Companion Guide*, the division of topics between Units 4 and 5 differs between the two guides (whereas they tracked closely for Units 1-3).
 

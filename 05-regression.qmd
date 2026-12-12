@@ -17,7 +17,7 @@ library(fastDummies)
 
 data <- import("https://learndata.net/nycschools.dta")
 
-# basic data processing needed to use this dataset, copied from Part 3:
+# basic data processing needed to use this dataset, copied from Unit 3:
   # convert quantitative variables currently
   # stored as characters to numbers
   data <- data |> mutate(thgrmathela = parse_number(thgrmathela))
