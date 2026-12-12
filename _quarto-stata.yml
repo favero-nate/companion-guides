@@ -4,12 +4,12 @@ project:
 book:
   title: "Stata Companion Guide"
   chapters:
-    - part: "Part 4: Comparing Means/Medians, Data Management"
+    - part: "Unit 4: Comparing Means/Medians, Data Management"
       chapters:
       - 04-stata-qual-quant-comparisons-section-1.qmd
       - 04-stata-qual-quant-comparisons-section-2.qmd
       - 04-lab.qmd
-    - part: "Part 5: Qualitative Variables"
+    - part: "Unit 5: Qualitative Variables"
       chapters:
       - 04-qual-qual-comparisons.qmd
       - 04-regression.qmd

@@ -7,13 +7,13 @@ Even if you are not using that textbook, you are welcome to use this guide.
 ::: {.content-visible when-profile="stata"}
 Some similar materials are available for learning R at the sister site: <https://favero-nate.github.io/companion-guides/r/>
 
-If you wish to download a PDF of the text from this guide, one is available here: <https://favero-nate.github.io/companion-guides/stata/Stata-Companion-Guide.pdf>
+If you wish to download a PDF of the text from this guide, one is available [here](https://favero-nate.github.io/companion-guides/stata/Stata-Companion-Guide.pdf).
 :::
 
 ::: {.content-visible when-profile="r"}
 Some similar materials are available for learning Stata at the sister site: <https://favero-nate.github.io/companion-guides/stata/>
 
-If you wish to download a PDF of the text from this guide, one is available here: <https://favero-nate.github.io/companion-guides/r/R-Companion-Guide.pdf>
+If you wish to download a PDF of the text from this guide, one is available [here](https://favero-nate.github.io/companion-guides/r/R-Companion-Guide.pdf).
 :::
 
 ## Contents

@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "R Companion Guide",
     "section": "",
-    "text": "Preface\nThis is a guide to learning R. The structure roughly follows the 2nd edition of Statistics Minus the Math: https://minusthemath.com/2e/\nEven if you are not using that textbook, you are welcome to use this guide.\nSome similar materials are available for learning Stata at the sister site: https://favero-nate.github.io/companion-guides/stata/\nIf you wish to download a PDF of the text from this guide, one is available here: https://favero-nate.github.io/companion-guides/r/R-Companion-Guide.pdf",
+    "text": "Preface\nThis is a guide to learning R. The structure roughly follows the 2nd edition of Statistics Minus the Math: https://minusthemath.com/2e/\nEven if you are not using that textbook, you are welcome to use this guide.\nSome similar materials are available for learning Stata at the sister site: https://favero-nate.github.io/companion-guides/stata/\nIf you wish to download a PDF of the text from this guide, one is available here.",
     "crumbs": [
       "Preface"
     ]
@@ -56,7 +56,7 @@
     "section": "",
     "text": "Model script\nDataset source: https://onlinestatbook.com/2/case_studies/binge.html",
     "crumbs": [
-      "Part 1: Getting Started",
+      "Unit 1: Getting Started",
       "Introduction"
     ]
   },
@@ -67,7 +67,7 @@
     "section": "",
     "text": "# This is a note to myself, called a \"comment\"\ndata &lt;- read.csv(\"https://learndata.net/binge.csv\")\nView(data)\ndata$sex_text\ndata_posts &lt;- read.csv(\"https://learndata.net/posts.csv\")",
     "crumbs": [
-      "Part 1: Getting Started",
+      "Unit 1: Getting Started",
       "Introduction"
     ]
   },
@@ -78,7 +78,7 @@
     "section": "Key concepts/syntax:",
     "text": "Key concepts/syntax:\n\nread.csv(): load in a dataset stored in “csv” format\ndata &lt;- read.csv(\"https://learndata.net/binge.csv\")\nView(): show the data in a spreadsheet view\nView(data)\nreferring to variables within a dataset: usually when you refer to a variable you also need to indicate the dataset, sometimes you can use $ to connect the name of the dataset to the name of the variable (column)\ndata$sex_text\nclear out workspace: in RStudio, click the broom icon in the “environment”\nTo leave a comment in an R script, use #\n# This is a note to myself, called a \"comment\"\nComment (or uncomment) several lines in a row: in RStudio, select the lines in the R script you want to modify, and then from the drop-down menu select Code &gt; Comment/Uncomment Lines",
     "crumbs": [
-      "Part 1: Getting Started",
+      "Unit 1: Getting Started",
       "Introduction"
     ]
   },
@@ -89,7 +89,7 @@
     "section": "",
     "text": "Model script",
     "crumbs": [
-      "Part 1: Getting Started",
+      "Unit 1: Getting Started",
       "Simple Graphs"
     ]
   },
@@ -100,7 +100,7 @@
     "section": "",
     "text": "data &lt;- read.csv(\"https://learndata.net/binge.csv\")\n\n# Graphs for qualitative variables (using variable sex_text)\n\nbarplot(table(data$sex_text))\n\npie(table(data$sex_text))\n\n# Graphs for quantitative variables (using variable modrunk)\n\nhist(data$modrunk)\n\nplot(density(data$modrunk))\n\nboxplot(data$modrunk)\nboxplot(data$modrunk, horizontal = TRUE)\n\nstripchart(data$modrunk)\nstripchart(data$modrunk, method = \"jitter\")\n\ninstall.packages(\"vioplot\")\nlibrary(vioplot)\nvioplot(data$modrunk)\nvioplot(data$modrunk, horizontal = TRUE)",
     "crumbs": [
-      "Part 1: Getting Started",
+      "Unit 1: Getting Started",
       "Simple Graphs"
     ]
   },
@@ -111,7 +111,7 @@
     "section": "Key concepts/syntax:",
     "text": "Key concepts/syntax:\n\nbarplot(table()): create a simple bar graph\nbarplot(table(data$sex_text))\npie(table()): create a simple pie chart\npie(table(data$sex_text))\nhist(): create a histogram\nhist(data$modrunk)\nplot(density()): create a k-density plot\nplot(density(data$modrunk))\nboxplot(): create a boxplot\nboxplot(data$modrunk, horizontal = TRUE)\nstripchart(): create a strip plot\nstripchart(data$modrunk, method = \"jitter\")\ninstall.packages(): install a package\ninstall.packages(\"vioplot\")\nlibrary(): load in a package (for this session)\nlibrary(vioplot)\nvioplot: create a violin plot, using the vioplot package\nvioplot(data$modrunk, horizontal = TRUE)",
     "crumbs": [
-      "Part 1: Getting Started",
+      "Unit 1: Getting Started",
       "Simple Graphs"
     ]
   },
@@ -122,7 +122,7 @@
     "section": "",
     "text": "Model script",
     "crumbs": [
-      "Part 1: Getting Started",
+      "Unit 1: Getting Started",
       "Variable Types"
     ]
   },
@@ -133,7 +133,7 @@
     "section": "",
     "text": "install.packages(\"rio\")\nlibrary(rio)\ndata &lt;- import(\"https://learndata.net/binge.Rds\", trust = TRUE)\nstr(data)\nlevels(data$sex_factor)",
     "crumbs": [
-      "Part 1: Getting Started",
+      "Unit 1: Getting Started",
       "Variable Types"
     ]
   },
@@ -144,7 +144,7 @@
     "section": "Key concepts/syntax:",
     "text": "Key concepts/syntax:\n\nnumeric variables: often indicated as num for short, there are many different specific numeric types\ncharacter variables: often indicated as chr for short, these are text (non-numeric) variables, also known as string variables\nfactor variables: sometimes indicated as fct for short, these are qualitative variables that take on specific levels (which can be text) from a finite list\nimport(): flexible command for loading data files, using the `rio`` package\ndata &lt;- import(\"https://learndata.net/binge.Rds\", trust = TRUE)\nstr(): show the variable type for each variable in a dataset\nstr(data)\nlevels(): show the levels of a factor variable\nlevels(data$sex_factor)",
     "crumbs": [
-      "Part 1: Getting Started",
+      "Unit 1: Getting Started",
       "Variable Types"
     ]
   },
@@ -155,7 +155,7 @@
     "section": "",
     "text": "Now it’s time to try things out for yourself. Complete each of the following steps, based on what we learned in this unit. As you work with the dataset, it may be helpful to examine its codebook.\nUnless your instructor tells you otherwise, use an R script to execute all code needed to accomplish the following:\n\nLoad in the social media posts dataset (posts.csv). You can download it here (csv) and save it on your computer. Or you can load the file directly into R through the web at the following URL: https://learndata.net/posts.csv\n\n\nSelect four variables to examine. Make sure to choose at least one qualitative (or ordinal) variable and one quantitative variable. Note that binary variables (with values of only 0 and 1) are considered qualitative variables.\nFor each of these four variables, make at least two graphs. If you are submitting your work to an instructor, you will probably want to save a copy of each graph in a Word document, which you can then submit to show you completed this assignment.\nSee the video at the bottom of this page for guidance on getting graphs out of R and into a Word doc. You can try using copy-paste. Another option is to take a screenshot and then paste this into your Word doc. One final option (in RStudio) is to click the “Export” button in the Plots window, allowing you to save the graph as its own file in a folder of your choosing; use the “Save as Image” option. In Word, you can then navigate to “insert” a “picture” from your device.\n\nAfter completing all of this, you should save your R script file in a folder that is convenient to access. It is a good idea at the end of your work to try starting a new R session and then running your entire R script at once, to make sure you have a clean script that can fully execute. If you are submitting work to an instructor, they will likely want you to send them both your script file and a Word doc containing your graphs.",
     "crumbs": [
-      "Part 1: Getting Started",
+      "Unit 1: Getting Started",
       "Put it into Practice"
     ]
   },
@@ -166,7 +166,7 @@
     "section": "",
     "text": "Model script",
     "crumbs": [
-      "Part 2: Description, File Types",
+      "Unit 2: Description, File Types",
       "Descriptive Statistics"
     ]
   },
@@ -177,7 +177,7 @@
     "section": "",
     "text": "data &lt;- read.csv(\"https://learndata.net/binge.csv\")\n\n# Descriptive statistics for quantitative variables\n\nsummary(data)\nsummary(data$modrunk)\nsummary(data$u_fam)\n\n#install.packages(\"psych\")  # uncomment if psych package not installed\nlibrary(psych)\ndescribe(data)\n\n# Frequency tables (especially useful for qualitative variables)\n\ntable(data$modrunk)\nprop.table(table(data$modrunk))\n\ntable(data$sex_text)\nprop.table(table(data$sex_text))",
     "crumbs": [
-      "Part 2: Description, File Types",
+      "Unit 2: Description, File Types",
       "Descriptive Statistics"
     ]
   },
@@ -188,7 +188,7 @@
     "section": "Key concepts/syntax:",
     "text": "Key concepts/syntax:\n\nsummary(): show some descriptive statistics (for quantitative variables), can be used in other ways too\nsummary(data)\ndescribe(): more detailed descriptive statistics for quantitative variables, using the psych package\ndescribe(data)\ntable(): can be used to create a frequency table\ntable(data$modrunk)\nprop.table(): can be used to convert frequencies in a table to proportions\nprop.table(table(data$modrunk))",
     "crumbs": [
-      "Part 2: Description, File Types",
+      "Unit 2: Description, File Types",
       "Descriptive Statistics"
     ]
   },
@@ -199,7 +199,7 @@
     "section": "",
     "text": "Key concepts:\nYou can download the zip file referenced in this lesson here: https://learndata.net/binge.zip",
     "crumbs": [
-      "Part 2: Description, File Types",
+      "Unit 2: Description, File Types",
       "File Types"
     ]
   },
@@ -210,7 +210,7 @@
     "section": "",
     "text": "zip file: a compressed file that can contain several files/folders within it\nExcel file: not a plain text file, created for use with Microsoft Excel and uses file ending “.xls” or “.xlsx”\nfixed width file: a plain text file format that uses a fixed number of characters for each column (requires access to a dictionary to indicate each column’s width), used to be popular but now less widely used\ntab delimited file: a plain text file format that uses tabs to indicate the next column\nR file: not a plain text file, created for use with the statistical program R and uses file ending “.Rdata”, “.Rda”, or “.Rds”\nStata data file: not a plain text file, created for use with the statistical program Stata and uses file ending “.dta”\ncomma delimited file: a plain text file format that uses commas to indicate the next column, can use file ending “.csv”",
     "crumbs": [
-      "Part 2: Description, File Types",
+      "Unit 2: Description, File Types",
       "File Types"
     ]
   },
@@ -221,7 +221,7 @@
     "section": "",
     "text": "Model script\nYou can download the zip file referenced in this lesson here: https://learndata.net/binge.zip",
     "crumbs": [
-      "Part 2: Description, File Types",
+      "Unit 2: Description, File Types",
       "Importing Files"
     ]
   },
@@ -232,7 +232,7 @@
     "section": "",
     "text": "# Note: you'll first need to download binge.zip,\n# available at https://learndata.net/binge.zip\n# Then, edit the following line to match the folder\n# where this file is located.\nsetwd(\"C:/Users/favero/Downloads\")\n\n#install.packages(\"rio\")  # uncomment if rio not installed\nlibrary(rio)\n\nunzip(\"binge.zip\")\n\ndata_from_xls &lt;- import(\"binge.xls\")\n\ndata_from_dta &lt;- import(\"binge.dta\")\n\ndata_from_tab &lt;- import(\"binge.tab\", format = \"tsv\")\n?import\n\n# save the dataset \"data_from_tab\" as an R object file in my working directory\nsaveRDS(data_from_tab, file = \"binge.rds\")",
     "crumbs": [
-      "Part 2: Description, File Types",
+      "Unit 2: Description, File Types",
       "Importing Files"
     ]
   },
@@ -243,7 +243,7 @@
     "section": "Key concepts/syntax:",
     "text": "Key concepts/syntax:\n\nsetwd(): set the “working directory,” which is the default folder on your computer in which Stata will look for files and output files\nsetwd(\"C:/Users/favero/learn data/example files\")\nunzip(): unzip (extract) a zip file\nunzip(\"binge.zip\")\n?: open a help file for a function or package\n?read.delim\nsaveRDS: save a dataset\nsaveRDS(data_from_tab, file = \"binge.rds\")",
     "crumbs": [
-      "Part 2: Description, File Types",
+      "Unit 2: Description, File Types",
       "Importing Files"
     ]
   },
@@ -254,7 +254,7 @@
     "section": "",
     "text": "Now it’s time to try things out for yourself. Complete each of the following steps, based on what we learned in this unit. As you work with the dataset, it may be helpful to examine its codebook.\nUnless your instructor tells you otherwise, use an R script to execute all code needed to accomplish the following (note: step 1 can be completed outside of R):\nAfter completing all of this, you should save your R script in a folder that is convenient to access. If you are submitting work to an instructor, they will likely want you to send them both your R script and a Word doc containing your results for items 2, 3, and 4 above.",
     "crumbs": [
-      "Part 2: Description, File Types",
+      "Unit 2: Description, File Types",
       "Put it into Practice"
     ]
   },
@@ -265,7 +265,7 @@
     "section": "",
     "text": "Data for this exercise comes from year 4 of the following study: Urban Institute. 2021. National Survey of Nonprofit Trends and Impacts Public Use Files. Accessible from https://datacatalog.urban.org/dataset/national-survey-nonprofit-trends-and-impacts-public-use-files (ODC-BY 1.0).↩︎",
     "crumbs": [
-      "Part 2: Description, File Types",
+      "Unit 2: Description, File Types",
       "Put it into Practice"
     ]
   },
@@ -276,7 +276,7 @@
     "section": "",
     "text": "Model script",
     "crumbs": [
-      "Part 3: Transformations, Associations",
+      "Unit 3: Transformations, Associations",
       "Transforming Variables"
     ]
   },
@@ -287,7 +287,7 @@
     "section": "",
     "text": "#install.packages(\"tidyverse\")  # uncomment if tidyverse not installed\n#install.packages(\"rio\")  # uncomment if rio not installed\nlibrary(tidyverse)\nlibrary(rio)\n\ndata &lt;- import(\"https://learndata.net/nycschools.dta\")\n\n# convert quantitative variables currently\n# stored as characters to numbers\ndata &lt;- data |&gt; mutate(iep = parse_number(iep))\ndata &lt;- data |&gt; mutate(blackhispanic = parse_number(blackhispanic))\ndata &lt;- data |&gt; mutate(ell = parse_number(ell))\ndata &lt;- data |&gt; mutate(thgrmathela = parse_number(thgrmathela))\n\n# rename thgrmathela to something more descriptive\ndata &lt;- data |&gt; rename(combined_score = thgrmathela)\n\n# log transform the ell variable\ndata &lt;- data |&gt; mutate(log_ell = log(ell))\n\n# relocate new variable to be next to the original\ndata &lt;- data |&gt; relocate(log_ell, .after = ell)\n\n# standard ell manually based on summary statistics\n#install.packages(\"psych\")  # uncomment if psych not installed\nlibrary(psych)\ndescribe(data$ell)\ndata &lt;- data |&gt; mutate(z_ell = (ell - 13.79) / 12.33)\n\n# drop the standardized variable and then recreate\n# it with simpler automated syntax, using scale()\ndata &lt;- data |&gt; select(!z_ell)\ndata &lt;- data |&gt; mutate(z_ell = scale(ell))\ndata &lt;- data |&gt; relocate(z_ell, .after = ell)",
     "crumbs": [
-      "Part 3: Transformations, Associations",
+      "Unit 3: Transformations, Associations",
       "Transforming Variables"
     ]
   },
@@ -298,7 +298,7 @@
     "section": "Key concepts/syntax:",
     "text": "Key concepts/syntax:\n\n|&gt;: this is called a “pipe” (sometimes also written as %&gt;%), here we use it to connect our dataset (data) to a data manipulation function (e.g., mutate(), rename())1\ndata &lt;- data |&gt; mutate(iep = parse_number(iep))\nmutate(): create a new variable (or overwrite an existing one), using the dplyr package which can be loaded in with library(tidyverse)2\ndata &lt;- data |&gt; mutate(z_ell = (ell - 13.79) / 12.33)\nparse_number(): convert a character variable to a numeric one by ignoring all non-numeric characters3\ndata &lt;- data |&gt; mutate(iep = parse_number(iep))\nrename(): rename a variable, using the dplyr package\ndata &lt;- data |&gt; rename(combined_score = thgrmathela)\nlog(): a function to create a log transformation (based on the natural log)\ndata &lt;- data |&gt; mutate(log_ell = log(ell))\nrelocate(): rearrange the ordering of variables, using the dplyr package\ndata &lt;- data |&gt; relocate(log_ell, .after = ell)\nselect(): select only a subset of variables (e.g., all but z_ell), using the dplyr package\ndata &lt;- data |&gt; select(!z_ell)\n!: means “not” (e.g., as is “not this variable”)\ndata &lt;- data |&gt; select(!z_ell)\nscale(): standardize a set of values (e.g., from a variable)\ndata &lt;- data |&gt; mutate(z_ell = scale(ell))",
     "crumbs": [
-      "Part 3: Transformations, Associations",
+      "Unit 3: Transformations, Associations",
       "Transforming Variables"
     ]
   },
@@ -309,7 +309,7 @@
     "section": "",
     "text": "For a more complete explanation, see https://moderndive.com/v2/03-wrangling.html#sec-piping or https://r4ds.hadley.nz/data-transform.html#sec-the-pipe↩︎\nFor more explanation of this and most other functions used in this section, see https://r4ds.hadley.nz/data-transform.html#columns↩︎\nFor more explanation, see https://r4ds.hadley.nz/numbers.html#making-numbers↩︎",
     "crumbs": [
-      "Part 3: Transformations, Associations",
+      "Unit 3: Transformations, Associations",
       "Transforming Variables"
     ]
   },
@@ -320,7 +320,7 @@
     "section": "",
     "text": "Model script",
     "crumbs": [
-      "Part 3: Transformations, Associations",
+      "Unit 3: Transformations, Associations",
       "Associations (for Quantitative Variables)"
     ]
   },
@@ -331,7 +331,7 @@
     "section": "",
     "text": "#install.packages(\"tidyverse\")  # uncomment if tidyverse not installed\n#install.packages(\"rio\")  # uncomment if rio not installed\n#install.packages(\"binsreg\")  # uncomment if binsreg not installed\nlibrary(tidyverse)\nlibrary(rio)\nlibrary(binsreg)\n\n# load in and prepare the data\nnycschools &lt;- import(\"https://learndata.net/nycschools.dta\")\nnycschools &lt;- nycschools |&gt; mutate(thgrmathela = parse_number(thgrmathela))\nnycschools &lt;- nycschools |&gt; rename(combined_score = thgrmathela)\n\n# calculate a correlation coefficient\ncor(nycschools$overallscore, nycschools$combined_score, use = \"complete\")\n\n# note that without the proper \"use\" option, we get\n# \"NA\" as our result due to missing observations\ncor(nycschools$overallscore, nycschools$combined_score)\n\n# three different ways to make the same plot\nplot(nycschools$combined_score, nycschools$overallscore)\nplot(nycschools$overallscore ~ nycschools$combined_score)\nplot(overallscore ~ combined_score, data = nycschools)\n\n# add a regression line to the current plot\nabline(lm(overallscore ~ combined_score, data = nycschools))\n\n# create a binned scatter plot\nbinsreg(nycschools$combined_score, nycschools$overallscore)",
     "crumbs": [
-      "Part 3: Transformations, Associations",
+      "Unit 3: Transformations, Associations",
       "Associations (for Quantitative Variables)"
     ]
   },
@@ -342,7 +342,7 @@
     "section": "Key concepts/syntax:",
     "text": "Key concepts/syntax:\n\ncor(): calculate correlations among variables\ncor(nycschools$overallscore, nycschools$combined_score, use = \"complete\")\nplot(): create a simple 2D plot, such as a scatter plot\nplot(nycschools$combined_score, nycschools$overallscore)\nabline(lm()): add a regression line to the current plot\nabline(lm(overallscore ~ combined_score, data = nycschools))",
     "crumbs": [
-      "Part 3: Transformations, Associations",
+      "Unit 3: Transformations, Associations",
       "Associations (for Quantitative Variables)"
     ]
   },
@@ -353,7 +353,7 @@
     "section": "",
     "text": "Model script",
     "crumbs": [
-      "Part 3: Transformations, Associations",
+      "Unit 3: Transformations, Associations",
       "Regression"
     ]
   },
@@ -364,7 +364,7 @@
     "section": "",
     "text": "#install.packages(\"tidyverse\")  # uncomment if tidyverse not installed\n#install.packages(\"rio\")  # uncomment if rio not installed\nlibrary(tidyverse)\nlibrary(rio)\n\n# load in and prepare the data (using code seen previously)\n  data &lt;- import(\"https://learndata.net/nycschools.dta\")\n  data &lt;- data |&gt; mutate(iep = parse_number(iep))\n  data &lt;- data |&gt; mutate(blackhispanic = parse_number(blackhispanic))\n  data &lt;- data |&gt; mutate(ell = parse_number(ell))\n  data &lt;- data |&gt; mutate(thgrmathela = parse_number(thgrmathela))\n  data &lt;- data |&gt; rename(combined_score = thgrmathela)\n\n# run a regression, then show a summary of its results\nregression1 &lt;- lm(overallscore ~ combined_score, data = data)\nsummary(regression1)\n\n# you can also combine the above into a single line\nsummary(lm(overallscore ~ combined_score, data = data))\n\n# another regression\nregression2 &lt;- lm(overallscore ~ combined_score + ell + iep +\n  blackhispanic + economicneedindex, data = data)\nsummary(regression2)\n\n# if you prefer R to avoid scientific notation (when practical),\n# you can change the scipen option in R to a higher value\n# (0 is the default; here we set it to 10)\noptions(scipen = 10)\n\n# now, see how scientific notation is barely used in the results\nsummary(regression2)",
     "crumbs": [
-      "Part 3: Transformations, Associations",
+      "Unit 3: Transformations, Associations",
       "Regression"
     ]
   },
@@ -375,7 +375,7 @@
     "section": "Key concepts/syntax:",
     "text": "Key concepts/syntax:\n\nlm(): run a linear (OLS) regression\nregression1 &lt;- lm(overallscore ~ combined_score, data = data)\nsummary(): show a summary, such as a summary of regression results\nsummary(regression1)\noptions(): change general options in R, such as scientific notation display settings\noptions(scipen = 10)",
     "crumbs": [
-      "Part 3: Transformations, Associations",
+      "Unit 3: Transformations, Associations",
       "Regression"
     ]
   },
@@ -386,7 +386,7 @@
     "section": "",
     "text": "Now it’s time to try things out for yourself. Complete each of the following steps, based on what we learned in this unit. As you work with the dataset, it may be helpful to examine its codebook.\nUnless your instructor tells you otherwise, use an R script to execute all code needed to accomplish the following (note: step 1 can be completed outside of R):\nAfter completing all of this, you should save your R script in a folder that is convenient to access. If you are submitting work to an instructor, they will likely want you to send them both your R script and a Word doc containing your results for items 4-6.",
     "crumbs": [
-      "Part 3: Transformations, Associations",
+      "Unit 3: Transformations, Associations",
       "Put it into Practice"
     ]
   },
@@ -397,7 +397,7 @@
     "section": "",
     "text": "This is a modified version of data obtained from The World Bank: https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators (CC-BY 4.0)↩︎",
     "crumbs": [
-      "Part 3: Transformations, Associations",
+      "Unit 3: Transformations, Associations",
       "Put it into Practice"
     ]
   },
@@ -408,7 +408,7 @@
     "section": "",
     "text": "Model script\nNote: This video describes “categorical” variables, also known as “qualitative” variables.",
     "crumbs": [
-      "Part 4: Qualitative Variables",
+      "Unit 4: Qualitative Variables",
       "Qualitative-Qualitative Relationships"
     ]
   },
@@ -419,7 +419,7 @@
     "section": "",
     "text": "#install.packages(\"tidyverse\")  # uncomment if tidyverse not installed\n#install.packages(\"rio\")  # uncomment if rio not installed\n#install.packages(\"gmodels\")  # uncomment if gmodels not installed\nlibrary(tidyverse)\nlibrary(rio)\nlibrary(gmodels)\n\ndata &lt;- import(\"https://learndata.net/nycschools.dta\")\n\n# we can use the CrossTable function from gmodels to make crosstabs\n# first, we create a table using default settings:\nCrossTable(data$schooltype, data$overallgrade)\n\n# the table above is very wide and may be difficult to read\n# let's switch the order in which we list our two variable so that\n# the variable with more values (overallgrade) will be shown as\n# rows rather than columns\nCrossTable(data$overallgrade, data$schooltype)\n\n# by default, many proportions are shown below each frequency\n# let's turn off all proportions except prop.r (row proportions)\nCrossTable(data$overallgrade, data$schooltype, prop.c = FALSE,\n  prop.t = FALSE, prop.chisq = FALSE)\n\n# an alternative if we prefer seeing column proportions:\nCrossTable(data$overallgrade, data$schooltype, prop.r = FALSE,\n  prop.t = FALSE, prop.chisq = FALSE)\n\n# to check for statistical significance, we can set chisq to TRUE:\nCrossTable(data$overallgrade, data$schooltype, prop.r = FALSE,\n  prop.t = FALSE, prop.chisq = FALSE, chisq = TRUE)\n\n# make a simple bar chart with the ggplot2 package (part of core tidyverse)\ndata |&gt;\n  ggplot(aes(overallgrade)) +\n  geom_bar()\n\n# filter out the observations where overallgrade is blank (missing)\ndata |&gt;\n  filter(overallgrade != \"\") |&gt;\n  ggplot(aes(overallgrade)) +\n  geom_bar()\n\n# create a grouped bar graph, grouping by schooltype\ndata |&gt;\n  filter(overallgrade != \"\") |&gt;\n  ggplot(aes(overallgrade)) +\n  geom_bar() +\n  facet_wrap(~ schooltype)\n\n# sometimes it is helpful to adjust the nrow option within\n# facet_wrap()\n# for example, we can use three rows so our subgraphs are\n# shown in a column rather than side-by-side\ndata |&gt;\n  filter(overallgrade != \"\") |&gt;\n  ggplot(aes(overallgrade)) +\n  geom_bar() +\n  facet_wrap(~ schooltype, nrow = 3)\n\n# alternatively, we can specify two variable within aes():\n# grade_factor is shown through the \"fill\" color while\n# schooltype is our main x variable\ndata |&gt;\n  filter(overallgrade != \"\") |&gt;\n  ggplot(aes(fill = overallgrade, x = schooltype)) +\n  geom_bar(position = \"dodge\")\n\n# change the label (title) for the \"fill\" legend to \"Grade\"\ndata |&gt;\n  filter(overallgrade != \"\") |&gt;\n  ggplot(aes(fill = overallgrade, x = schooltype)) +\n  geom_bar(position = \"dodge\") +\n  labs(fill = \"Grade\")\n\n# we can also display this information in a stacked bar chart\ndata |&gt;\n  filter(overallgrade != \"\") |&gt;\n  ggplot(aes(fill = overallgrade, x = schooltype)) +\n  geom_bar(position = \"fill\") +\n  labs(y = \"proportion\", fill = \"Grade\")",
     "crumbs": [
-      "Part 4: Qualitative Variables",
+      "Unit 4: Qualitative Variables",
       "Qualitative-Qualitative Relationships"
     ]
   },
@@ -430,7 +430,7 @@
     "section": "Key concepts/syntax:",
     "text": "Key concepts/syntax:\n\ndescribe(): create a crosstab (contingency table), using the gmodels package\nCrossTable(data$schooltype, data$overallgrade)\nggplot(): a tidyverse function for creating graphs that is very powerful but rather complicated1\ndata |&gt;\n  ggplot(aes(overallgrade)) +\n  geom_bar()\nfilter(): a tidyverse function to select only certain observations (rows) from a dataset2\ndata |&gt;\n  filter(overallgrade != \"\") |&gt;\n  ggplot(aes(overallgrade)) +\n  geom_bar()\n!=: means “not equal” (the exclamation point means “not”)\ndata |&gt;\n  filter(overallgrade != \"\") |&gt;\n  ggplot(aes(overallgrade)) +\n  geom_bar()",
     "crumbs": [
-      "Part 4: Qualitative Variables",
+      "Unit 4: Qualitative Variables",
       "Qualitative-Qualitative Relationships"
     ]
   },
@@ -441,7 +441,7 @@
     "section": "",
     "text": "For a more complete explanation, see https://moderndive.com/v2/02-visualization.html↩︎\nFor more explanation, see https://moderndive.com/v2/03-wrangling.html#sec-filter↩︎",
     "crumbs": [
-      "Part 4: Qualitative Variables",
+      "Unit 4: Qualitative Variables",
       "Qualitative-Qualitative Relationships"
     ]
   },
@@ -452,7 +452,7 @@
     "section": "",
     "text": "Model script\nNote: This video describes “categorical” variables, also known as “qualitative” variables.",
     "crumbs": [
-      "Part 4: Qualitative Variables",
+      "Unit 4: Qualitative Variables",
       "Qualitative-Quantitative Relationships"
     ]
   },
@@ -463,7 +463,7 @@
     "section": "",
     "text": "#install.packages(\"tidyverse\")  # uncomment if tidyverse not installed\n#install.packages(\"rio\")  # uncomment if rio not installed\n#install.packages(\"psych\")  # uncomment if psych not installed\nlibrary(tidyverse)\nlibrary(rio)\nlibrary(psych)\n\ndata &lt;- import(\"https://learndata.net/nycschools.dta\")\n\n# basic data processing needed to use this dataset, copied from Part 3:\n  # convert quantitative variables currently\n  # stored as characters to numbers\n  data &lt;- data |&gt; mutate(thgrmathela = parse_number(thgrmathela))\n  \n  # rename thgrmathela to something more descriptive\n  data &lt;- data |&gt; rename(combined_score = thgrmathela)\n\n# create a table with summary statistics for combined_score by schooltype  \ndescribeBy(data$combined_score, group=data$schooltype)\n\n# an alternative way to create a similar table using tidyverse functions\ndata |&gt;\n  group_by(schooltype) |&gt; \n  summarize(\n    n = sum(!is.na(combined_score)),\n    mean = mean(combined_score, na.rm = TRUE),\n    median = median(combined_score, na.rm = TRUE),\n    sd = sd(combined_score, na.rm = TRUE)\n  )\n\n# create a set of box plots showing this same relationship\nboxplot(combined_score ~ schooltype, data = data)\n\n# let's use a different qualitative variable (overallgrade)\nboxplot(combined_score ~ overallgrade, data = data)\n\n# now recreate the prior boxplot filtering out blanks\n# (missing values) before creating the plot\ndata_nonmissing_grade &lt;- data |&gt; filter(overallgrade != \"\")\nboxplot(combined_score ~ overallgrade, data = data_nonmissing_grade)",
     "crumbs": [
-      "Part 4: Qualitative Variables",
+      "Unit 4: Qualitative Variables",
       "Qualitative-Quantitative Relationships"
     ]
   },
@@ -474,7 +474,7 @@
     "section": "Key concepts/syntax:",
     "text": "Key concepts/syntax:\n\ndescribeBy(): compare means/medians across categories, using the psych package\ndescribeBy(data$combined_score, group=data$schooltype)\ngroup_by(): a tidyverse function to divide a dataset into groups (subsamples)1\ndata |&gt;\n  group_by(schooltype) |&gt; \n  summarize(\n    mean = mean(combined_score, na.rm = TRUE),\n  )\nsummarize(): a tidyverse function to get summary statistics (descriptive statistics)2\ndata |&gt;\n  group_by(schooltype) |&gt; \n  summarize(\n    mean = mean(combined_score, na.rm = TRUE),\n  )\n~: this symbol (a “tilde”) is used in R formula notation; it separates the dependent variable (which comes before ~) from the independent variable (which comes after ~)\nboxplot(combined_score ~ schooltype, data = data)",
     "crumbs": [
-      "Part 4: Qualitative Variables",
+      "Unit 4: Qualitative Variables",
       "Qualitative-Quantitative Relationships"
     ]
   },
@@ -485,7 +485,7 @@
     "section": "",
     "text": "For more explanation, see https://moderndive.com/v2/03-wrangling.html#sec-groupby or https://r4ds.hadley.nz/data-transform.html#group_by↩︎\nFor more explanation, see https://moderndive.com/v2/03-wrangling.html#sec-summarize or https://r4ds.hadley.nz/data-transform.html#sec-summarize↩︎",
     "crumbs": [
-      "Part 4: Qualitative Variables",
+      "Unit 4: Qualitative Variables",
       "Qualitative-Quantitative Relationships"
     ]
   },
@@ -496,7 +496,7 @@
     "section": "",
     "text": "Model script\nNote: This video describes “categorical” variables, also known as “qualitative” variables.",
     "crumbs": [
-      "Part 4: Qualitative Variables",
+      "Unit 4: Qualitative Variables",
       "Regression with Qualitative Variables"
     ]
   },
@@ -507,7 +507,7 @@
     "section": "",
     "text": "#install.packages(\"tidyverse\")  # uncomment if tidyverse not installed\n#install.packages(\"rio\")  # uncomment if rio not installed\n#install.packages(\"fastDummies\")  # uncomment if fastDummies not installed\nlibrary(tidyverse)\nlibrary(rio)\nlibrary(fastDummies)\n\ndata &lt;- import(\"https://learndata.net/nycschools.dta\")\n\n# basic data processing needed to use this dataset, copied from Part 3:\n  # convert quantitative variables currently\n  # stored as characters to numbers\n  data &lt;- data |&gt; mutate(thgrmathela = parse_number(thgrmathela))\n  \n  # rename thgrmathela to something more descriptive\n  data &lt;- data |&gt; rename(combined_score = thgrmathela)\n\n# for a string variable, it can be directly included\n# in a regression as a qualitative independent variable\nsummary(lm(combined_score ~ schooltype, data = data))\n\n# if I want more control over how the qualitative \n# variable is handled in the regression, I can use\n# the fastDummies package to create a set of dummy\n# variables from my qualitative variable, and then\n# I can enter these variables directly into the \n# regression (note: the variable schooltype_K-8 has\n# a hyphen in it, which requires referring to it as \n# `schooltype_K-8`)\ndata &lt;- data |&gt; dummy_cols(\"schooltype\")\nsummary(lm(combined_score ~ schooltype_Elementary + \n  `schooltype_K-8` + schooltype_Middle, data = data))\n\n# I can see how my results look different if I \n# change the reference category by leaving out one\n# category\nsummary(lm(combined_score ~ schooltype_Elementary + \n  schooltype_Middle, data = data))\n\n# if a qualitative variable is stored numerically, it\n# will be (incorrectly) treated as a quantitative variable\n# by default in a regression:\nsummary(lm(combined_score ~ district, data = data))\n\n# we can enclose the variable name with factor() so\n# R will know to treat the variable as qualitative\nsummary(lm(combined_score ~ factor(district), data = data))",
     "crumbs": [
-      "Part 4: Qualitative Variables",
+      "Unit 4: Qualitative Variables",
       "Regression with Qualitative Variables"
     ]
   },
@@ -518,7 +518,7 @@
     "section": "Key concepts/syntax:",
     "text": "Key concepts/syntax:\n\ndummy_cols(): create a set of dummy (binary) variables from a qualitative (categorical) variable, using the fastDummies package\ndata &lt;- data |&gt; dummy_cols(\"schooltype\")\nfactor(): treat a variable as a factor (qualitative variable)\nsummary(lm(combined_score ~ factor(district), data = data))",
     "crumbs": [
-      "Part 4: Qualitative Variables",
+      "Unit 4: Qualitative Variables",
       "Regression with Qualitative Variables"
     ]
   },
@@ -529,7 +529,7 @@
     "section": "",
     "text": "Now it’s time to try things out for yourself. Complete each of the following steps, based on what we learned in this unit. As you work with the dataset, it may be helpful to examine its codebook.\nUnless your instructor tells you otherwise, use an R script to execute all code needed to accomplish the following:\nAfter completing all of this, you should save your R script in a folder that is convenient to access. If you are submitting work to an instructor, they will likely want you to send them both your R script and a Word doc containing your results.",
     "crumbs": [
-      "Part 4: Qualitative Variables",
+      "Unit 4: Qualitative Variables",
       "Put it into Practice"
     ]
   },
@@ -540,7 +540,7 @@
     "section": "",
     "text": "This is a modified version of data obtained from Sønderskov and colleagues: https://doi.org/10.17605/OSF.IO/62BV5 (CC-BY 4.0)↩︎",
     "crumbs": [
-      "Part 4: Qualitative Variables",
+      "Unit 4: Qualitative Variables",
       "Put it into Practice"
     ]
   },
@@ -551,7 +551,7 @@
     "section": "",
     "text": "Model script",
     "crumbs": [
-      "Part 5: Data Management, Qualitative Dependent Variables",
+      "Unit 5: Data Management, Qualitative Dependent Variables",
       "Data Management"
     ]
   },
@@ -562,7 +562,7 @@
     "section": "",
     "text": "#install.packages(\"tidyverse\")  # uncomment if tidyverse not installed\n#install.packages(\"rio\")  # uncomment if rio not installed\n#install.packages(\"fastDummies\")  # uncomment if fastDummies not installed\nlibrary(tidyverse)\nlibrary(rio)\nlibrary(fastDummies)\n\ndata &lt;- import(\"https://learndata.net/nycschools.dta\")\n\n# create a factor variable from a string variable\ndata &lt;- data |&gt;\n  mutate(grade_factor = factor(overallgrade, exclude = \"\"))\n\n# create a table to check mapping of new variable to old one\ntable(data$overallgrade, data$grade_factor, useNA = \"ifany\")\n\n# create dummy variables from the original string variable\ndata &lt;- data |&gt;\n  dummy_cols(\"overallgrade\")\n\n# create a table to check how the coding of the first new\n# dummy variable compares to the original variable,\n# with NAs included in the table (to check how missing\n# data is handled)\ntable(data$overallgrade, data$overallgrade_A, useNA = \"ifany\")\n\n# since NAs were handled incorrectly, drop these dummy\n# variables from the dataset and start over\ndata &lt;- data |&gt;\n  select(!overallgrade_:overallgrade_F)\n\n# let's instead try feeding the factor variable we created into\n# the dummy_cols function (so NAs are handled correctly)\ndata &lt;- data |&gt;\n  dummy_cols(\"grade_factor\")\n\n# we again create a table to double-check what the coding looks\n# like for one of our new dummy variables\ntable(data$overallgrade, data$grade_factor_A, useNA = \"ifany\")\n\n# we can also check how the dummy variable indicating missingness\n# is coded:\ntable(data$overallgrade, data$grade_factor_NA, useNA = \"ifany\")",
     "crumbs": [
-      "Part 5: Data Management, Qualitative Dependent Variables",
+      "Unit 5: Data Management, Qualitative Dependent Variables",
       "Data Management"
     ]
   },
@@ -573,7 +573,7 @@
     "section": "Key concepts/syntax:",
     "text": "Key concepts/syntax:\nNo new functions were introduced in this lesson. But whenever manipulating variables, remember to double-check whether you’ve correctly handled missing values (NA for numeric/factor variables; \"\" for string variables). The useNA parameter of the table() function often helps with investigating this.",
     "crumbs": [
-      "Part 5: Data Management, Qualitative Dependent Variables",
+      "Unit 5: Data Management, Qualitative Dependent Variables",
       "Data Management"
     ]
   },
@@ -584,7 +584,7 @@
     "section": "",
     "text": "Model script",
     "crumbs": [
-      "Part 5: Data Management, Qualitative Dependent Variables",
+      "Unit 5: Data Management, Qualitative Dependent Variables",
       "Recoding Variables"
     ]
   },
@@ -595,7 +595,7 @@
     "section": "",
     "text": "#install.packages(\"tidyverse\")  # uncomment if tidyverse not installed\n#install.packages(\"rio\")  # uncomment if rio not installed\nlibrary(tidyverse)\nlibrary(rio)\n\ndata &lt;- import(\"https://learndata.net/nycschools.dta\")\n\n# we learned in the prior section one way to create binary indicators;\n# we can also create a binary indicator using mutate() and case_when()\n# this approach is more complicated but is flexible and works for\n# many recoding tasks\ndata &lt;- data |&gt;\n  mutate(grade_A = case_when(\n    overallgrade == \"A\" ~ 1,\n    overallgrade == \"\" ~ NA,\n    .default  = 0\n    )\n  )\n\n# create a table to check mapping of new variable to old one\ntable(data$overallgrade, data$grade_A, useNA = \"ifany\")",
     "crumbs": [
-      "Part 5: Data Management, Qualitative Dependent Variables",
+      "Unit 5: Data Management, Qualitative Dependent Variables",
       "Recoding Variables"
     ]
   },
@@ -606,7 +606,7 @@
     "section": "Key concepts/syntax:",
     "text": "Key concepts/syntax:\n\ncase_when(): a powerful but somewhat complex tidyverse function for recoding variables1\n==: check whether two things are equal (whereas a single equal sign tells R to make them be equal)",
     "crumbs": [
-      "Part 5: Data Management, Qualitative Dependent Variables",
+      "Unit 5: Data Management, Qualitative Dependent Variables",
       "Recoding Variables"
     ]
   },
@@ -617,7 +617,7 @@
     "section": "",
     "text": "For more explanation, see https://moderndive.com/v2/93-appendixC.html#sec-appendix-changing-values or https://r4ds.hadley.nz/logicals.html#case_when↩︎",
     "crumbs": [
-      "Part 5: Data Management, Qualitative Dependent Variables",
+      "Unit 5: Data Management, Qualitative Dependent Variables",
       "Recoding Variables"
     ]
   },
@@ -628,7 +628,7 @@
     "section": "",
     "text": "Model script\nNote: This video describes “categorical” variables, also known as “qualitative” variables.",
     "crumbs": [
-      "Part 5: Data Management, Qualitative Dependent Variables",
+      "Unit 5: Data Management, Qualitative Dependent Variables",
       "Regression and Qualitative Dependent Variables"
     ]
   },
@@ -639,7 +639,7 @@
     "section": "",
     "text": "#install.packages(\"tidyverse\")  # uncomment if tidyverse not installed\n#install.packages(\"rio\")  # uncomment if rio not installed\n#install.packages(\"fastDummies\")  # uncomment if fastDummies not installed\nlibrary(tidyverse)\nlibrary(rio)\nlibrary(fastDummies)\n\ndata &lt;- import(\"https://learndata.net/nycschools.dta\")\n\n# basic data processing needed to use this dataset, copied from Part 3:\n  # convert quantitative variables currently\n  # stored as characters to numbers\n  data &lt;- data |&gt; mutate(thgrmathela = parse_number(thgrmathela))\n  \n  # rename thgrmathela to something more descriptive\n  data &lt;- data |&gt; rename(combined_score = thgrmathela)\n\n# needed code from prior sections of Part 5:\n  # create a factor variable from a string variable\n  data &lt;- data |&gt;\n    mutate(grade_factor = factor(overallgrade, exclude = \"\"))\n\n  # using the fastDummies package, we can quickly convert a factor\n  # variable to a set of binary variables (with NAs handled correctly)\n  data &lt;- data |&gt;\n    dummy_cols(\"grade_factor\")\n  \n# we can also perform ordinary (linear) regression with a dummy\n# dependent variable, which is perhaps the simplest way to\n# analyze a qualitative dependent variable using regression\nsummary(lm(grade_factor_A ~ schooltype + combined_score, data = data))\n\n# the regression above showed us predictions for a school\n# receiving an overall grade of A; if we want predictions\n# for each possible grade, we can run a series of regressions\nsummary(lm(grade_factor_B ~ schooltype + combined_score, data = data))\nsummary(lm(grade_factor_C ~ schooltype + combined_score, data = data))\nsummary(lm(grade_factor_D ~ schooltype + combined_score, data = data))\nsummary(lm(grade_factor_F ~ schooltype + combined_score, data = data))\n\n# if you want confidence intervals for a regression, you\n# can save the result to an object, then use confint()\nlm1 &lt;- lm(grade_factor_A ~ schooltype + combined_score, data = data)\nconfint(lm1)\n\n# by default, 95% confidence intervals are shown, but you\n# can change the confidence level\nconfint(lm1, level = 0.9)\nconfint(lm1, level = 0.99)\n\n# if we want to run a regression with only elementary schools,\n# we can use the filter() function to create a new dataset\n# with only this subset of schools, then run our regression\ndata_elementary &lt;- data |&gt;\n  filter(schooltype == \"Elementary\")\nsummary(lm(grade_factor_A ~ combined_score, data = data_elementary))\n\n# we can similarly look at non-elementary schools\ndata_non_elementary &lt;- data |&gt;\n  filter(schooltype != \"Elementary\")\nsummary(lm(grade_factor_A ~ combined_score, data = data_non_elementary))",
     "crumbs": [
-      "Part 5: Data Management, Qualitative Dependent Variables",
+      "Unit 5: Data Management, Qualitative Dependent Variables",
       "Regression and Qualitative Dependent Variables"
     ]
   },
@@ -650,7 +650,7 @@
     "section": "Key concepts/syntax:",
     "text": "Key concepts/syntax:\n\nconfint(): show confidence intervals for estimates\nconfint(lm1)",
     "crumbs": [
-      "Part 5: Data Management, Qualitative Dependent Variables",
+      "Unit 5: Data Management, Qualitative Dependent Variables",
       "Regression and Qualitative Dependent Variables"
     ]
   },
@@ -661,7 +661,7 @@
     "section": "",
     "text": "Now it’s time to try things out for yourself. Complete each of the following steps, based on what we learned in this unit. As you work with the dataset, it may be helpful to examine its codebook.\nUnless your instructor tells you otherwise, use an R script to execute all code needed to accomplish the following:\nAfter completing all of this, you should save your R script in a folder that is convenient to access. If you are submitting work to an instructor, they will likely want you to send them both your R script and a Word doc containing your results.",
     "crumbs": [
-      "Part 5: Data Management, Qualitative Dependent Variables",
+      "Unit 5: Data Management, Qualitative Dependent Variables",
       "Put it into Practice"
     ]
   },
@@ -672,7 +672,7 @@
     "section": "",
     "text": "This is a modified version of data obtained from Sønderskov and colleagues: https://doi.org/10.17605/OSF.IO/62BV5 (CC-BY 4.0)↩︎",
     "crumbs": [
-      "Part 5: Data Management, Qualitative Dependent Variables",
+      "Unit 5: Data Management, Qualitative Dependent Variables",
       "Put it into Practice"
     ]
   },

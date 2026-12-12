@@ -10,19 +10,19 @@ book:
   date: "12/5/2026"
   chapters:
     - index.qmd
-    - part: "Part 1: Getting Started"
+    - part: "Unit 1: Getting Started"
       chapters:
       - 01-intro.qmd
       - 01-simple-graphs.qmd
       - 01-var-types.qmd
       - 01-lab.qmd
-    - part: "Part 2: Description, File Types"
+    - part: "Unit 2: Description, File Types"
       chapters:
       - 02-descriptive-stats.qmd
       - 02-file-types.qmd
       - 02-importing-files.qmd
       - 02-lab.qmd
-    - part: "Part 3: Transformations, Associations"
+    - part: "Unit 3: Transformations, Associations"
       chapters:
       - 03-transformations.qmd
       - 03-associations.qmd

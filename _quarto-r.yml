@@ -4,13 +4,13 @@ project:
 book:
   title: "R Companion Guide"
   chapters:
-    - part: "Part 4: Qualitative Variables"
+    - part: "Unit 4: Qualitative Variables"
       chapters:
       - 04-qual-qual-comparisons.qmd
       - 04-qual-quant-comparisons.qmd
       - 04-regression.qmd
       - 04-lab.qmd
-    - part: "Part 5: Data Management, Qualitative Dependent Variables"
+    - part: "Unit 5: Data Management, Qualitative Dependent Variables"
       chapters:
       - 05-data-management.qmd
       - 05-recoding.qmd
@@ -23,3 +23,5 @@ format:
     documentclass: scrreprt
     toc-depth: 1
     number-sections: false
+    geometry:
+     - bottom=35mm
